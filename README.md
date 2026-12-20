@@ -1,6 +1,6 @@
 # flutter_vedic · 法律文档
 
-「印占星盘（Vedic / Jyotish）」独立版的用户服务协议、隐私保护政策与 VIP 自动续费说明，用于 Google Play / App Store 上架审核填写与线上公示。
+「印占星盘（Vedic / Jyotish）」独立版的用户服务协议、隐私保护政策、VIP 自动续费说明与金币充值协议，用于 Google Play / App Store 上架审核填写与线上公示。
 
 ---
 
@@ -11,6 +11,7 @@
 | **📋 用户服务协议** | `https://yyds-html.github.io/flutter_vedic/terms.html` | Google Play / App Store 审核填写「用户协议」 |
 | **🔒 隐私保护政策** | `https://yyds-html.github.io/flutter_vedic/privacy.html` | Google Play / App Store 审核填写「隐私政策网址」 |
 | **💎 VIP 自动续费说明** | `https://yyds-html.github.io/flutter_vedic/auto-renewal.html` | 会员自动续订与取消指引 |
+| **🪙 金币充值协议** | `https://yyds-html.github.io/flutter_vedic/coin-agreement.html` | 金币购买、使用、退款与账号规则 |
 
 > 以上为文档正式访问地址，可直接复制填入应用商店后台。
 
@@ -24,6 +25,7 @@
 | `terms.html` | 用户服务协议与免责声明正文 |
 | `privacy.html` | 隐私保护政策正文 |
 | `auto-renewal.html` | VIP 会员自动续费服务说明正文 |
+| `coin-agreement.html` | 金币充值协议正文（中英文） |
 | `user_agreement.html` / `user-agreement.html` | 跳转至 `terms.html` 的兼容别名 |
 | `privacy_policy.html` / `privacy-policy.html` | 跳转至 `privacy.html` 的兼容别名 |
 

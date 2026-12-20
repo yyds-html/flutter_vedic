@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>金币充值协议 - 印占星盘（Vedic） | Coin Recharge Agreement</title>
+  <meta name="description" content="金币充值、到账、使用、退款与账号规则说明。">
+  <style>
+    :root {
+      --bg: #F9F7F2;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2C2B;
+      --text-sub: #5C625E;
+      --text-hint: #8D948F;
+      --accent: #556B48;
+      --accent-soft: rgba(85, 107, 72, 0.08);
+      --gold: #B88E3E;
+      --border: rgba(0, 0, 0, 0.08);
+      --header-border: rgba(0, 0, 0, 0.06);
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141615;
+        --card-bg: #1E201F;
+        --text-main: #E5E7E6;
+        --text-sub: #A2A8A4;
+        --text-hint: #6E7571;
+        --accent: #8FA87F;
+        --accent-soft: rgba(143, 168, 127, 0.12);
+        --gold: #D4A857;
+        --border: rgba(255, 255, 255, 0.08);
+        --header-border: rgba(255, 255, 255, 0.06);
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--header-border);
+      padding: 16px 24px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      background: linear-gradient(135deg, var(--gold), var(--accent));
+      border-radius: 6px;
+    }
+
+    .lang-btn {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--accent);
+      color: #FFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .meta-tag {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-sub); }
+    ul, ol { margin: 12px 0 18px 24px; color: var(--text-sub); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--text-main); font-weight: 500; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--header-border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .article-card { padding: 24px 18px; border-radius: 14px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge"></span>
+        <span>印占星盘 · Vedic</span>
+      </a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">Switch to English</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-card">
+      <!-- 中文版内容 -->
+      <div id="content-zh">
+        <div class="meta">
+          <span class="meta-tag">增值服务条款</span>
+          <span>生效日期：2026 年 12 月 21 日</span>
+          <span>适用应用：印占星盘（Vedic / Jyotish）</span>
+        </div>
+
+        <h1>金币充值协议</h1>
+        <div class="subtitle">本协议是《用户服务协议》的组成部分，用于说明应用内金币的购买、到账、使用、退款与账号规则。</div>
+
+        <div class="highlight-box">
+          <p><strong>重要提示：</strong>金币为本应用内使用的虚拟计量单位（消耗型数字商品），仅可用于兑换应用内增值服务。金币不可提现、不可转让、不可赠予他人账号，亦不可反向兑换为法定货币或任何外部财产。</p>
+        </div>
+
+        <h2>一、金币性质与用途</h2>
+        <ul>
+          <li><strong>虚拟道具属性：</strong>金币是应用内虚拟计量单位（消耗型数字商品），并非法定货币、电子货币、预付卡、理财产品或其他金融资产。</li>
+          <li><strong>使用范围：</strong>金币可用于兑换应用内命理报告、深度解读、AI 解读、合盘或报告生成等增值服务；具体可用功能、所需金币数量及消耗规则以应用内页面实时展示为准。</li>
+          <li><strong>使用限制：</strong>金币不可提现、不可转让、不可在不同账号之间转移，也不可反向兑换为法定货币或任何外部财产。除法律法规另有规定或应用商店规则要求外，已消费的金币不予退还。</li>
+          <li><strong>活动金币：</strong>通过邀请、签到或运营活动赠送的金币，按照对应活动规则发放与使用，可能存在有效期、用途范围或风控限制。</li>
+        </ul>
+
+        <h2>二、购买价格与支付渠道</h2>
+        <ul>
+          <li><strong>价格展示：</strong>金币充值档位、包含金币数量与价格以应用内购买页面展示为准。不同地区、币种、应用商店渠道或促销活动下的价格可能存在差异。</li>
+          <li><strong>官方结算：</strong>充值款项由 Google Play Billing 或 Apple App Store 官方结算系统扣除，本应用不收集或留存您的银行卡号、支付密码等金融凭证。</li>
+          <li><strong>发放到账：</strong>支付成功并完成校验后，金币将自动发放至您当前使用的账号。若因网络延迟、商店回调延迟或待处理支付导致短时未到账，请稍候或重启应用刷新余额。</li>
+          <li><strong>未成年人：</strong>未成年人应在监护人同意与指导下进行充值；如因误操作产生扣款，请及时联系应用商店或我们的客服邮箱协助处理。</li>
+        </ul>
+
+        <h2>三、账号绑定与跨设备使用</h2>
+        <ul>
+          <li><strong>云端绑定：</strong>登录后的金币余额与交易流水会与您的应用账号绑定并通过云端同步，用于跨设备恢复、订单核对与客服处理。</li>
+          <li><strong>游客状态：</strong>未登录或游客状态下，金币余额与当前安装实例关联；卸载重装、清除应用数据或更换设备可能导致余额无法找回。</li>
+          <li><strong>绑定建议：</strong>为避免余额丢失，强烈建议您在充值前或使用过程中绑定 Google 账号或登录邮箱，并妥善保管账号凭证。账号切换后金币余额随当前账号展示，不支持账号间转移金币。</li>
+        </ul>
+
+        <h2>四、退款与未到账处理</h2>
+        <ul>
+          <li><strong>退款政策：</strong>金币属于即时交付的消耗型数字商品，充值到账即视为交付完成，已消耗金币原则上不支持退款。退款申请受 Google Play 或 Apple App Store 官方退款政策约束，请向对应应用商店提交。</li>
+          <li><strong>退款冲正：</strong>如发生退款或交易撤销，我们可能相应扣减未消费金币余额或限制对应权益；已消费部分我们保留依法追偿或后续冲正的权利。</li>
+          <li><strong>异常处理：</strong>如遇支付成功但金币未到账、重复扣款或其他异常，请复制应用内展示的「账户 ID」，保留应用商店订单号（如 GPA.xxxx），发送邮件至 support@luopan.app，我们将在核实后为您补发或协助处理。</li>
+        </ul>
+
+        <h2>五、风险提示与违规处理</h2>
+        <ul>
+          <li><strong>禁止违规获取：</strong>严禁通过盗刷、恶意退款、虚假交易、批量注册、自动化脚本、邀请作弊或其他不正当方式获取金币。</li>
+          <li><strong>违规处置：</strong>一经发现违规行为，我们有权在合理范围内冻结或扣除违规所得金币、暂停或终止相关账号权益，并保留追究法律责任的权利。</li>
+          <li><strong>无收益承诺：</strong>金币不具备保值、增值或投资属性，本应用不对金币作任何收益承诺。</li>
+        </ul>
+
+        <h2>六、协议更新与联系我们</h2>
+        <p>我们可能因功能调整、商品变化或法律法规要求更新本协议，并通过应用内页面或线上协议页面公示。更新后您继续使用相关服务，即视为接受更新后的协议内容。</p>
+        <ul>
+          <li>运营团队：<strong>LUOPAN Team</strong></li>
+          <li>客服邮箱：<strong>support@luopan.app</strong></li>
+          <li>联系时请提供「账户 ID」及 Google Play / Apple 订单号（如 GPA.xxxx），以便我们尽快核对。</li>
+        </ul>
+      </div>
+
+      <!-- English Version -->
+      <div id="content-en" style="display: none;">
+        <div class="meta">
+          <span class="meta-tag">Value-Added Service Terms</span>
+          <span>Effective Date: December 21, 2026</span>
+          <span>Applicable App: Vedic Astrology (Vedic / Jyotish)</span>
+        </div>
+
+        <h1>Coin Recharge Agreement</h1>
+        <div class="subtitle">This agreement forms part of the User Agreement and explains the purchase, delivery, use, refund and account rules for in-app coins.</div>
+
+        <div class="highlight-box">
+          <p><strong>Important:</strong> Coins are virtual units (consumable digital items) used within this app and may only be redeemed for in-app value-added services. Coins cannot be withdrawn, transferred, gifted to another account, or exchanged back for fiat currency or any external property.</p>
+        </div>
+
+        <h2>1. Nature and Use of Coins</h2>
+        <ul>
+          <li><strong>Virtual Item:</strong> Coins are in-app virtual units (consumable digital items). They are not legal tender, e-money, prepaid cards, wealth-management products or other financial assets.</li>
+          <li><strong>Scope of Use:</strong> Coins may be redeemed for in-app astrology reports, in-depth interpretations, AI readings, synastry or report generation, and other value-added services. Available features, coin costs and consumption rules are subject to the in-app screens.</li>
+          <li><strong>Restrictions:</strong> Coins cannot be withdrawn, transferred, moved between accounts, or exchanged for fiat currency or any external property. Except as required by applicable law or app-store rules, consumed coins are non-refundable.</li>
+          <li><strong>Promotional Coins:</strong> Coins granted through referrals, check-ins or campaigns are issued and used under the relevant campaign rules and may be subject to expiry dates, usage scope or risk-control limits.</li>
+        </ul>
+
+        <h2>2. Pricing and Payment Channels</h2>
+        <ul>
+          <li><strong>Pricing:</strong> Recharge packages, coin amounts and prices are subject to the in-app purchase page. Prices may vary by region, currency, app-store channel or promotional activity.</li>
+          <li><strong>Official Billing:</strong> Payments are processed by Google Play Billing or Apple App Store. The app does not collect or store your card number, payment password or other financial credentials.</li>
+          <li><strong>Delivery:</strong> After a successful payment and verification, coins are credited to your current account automatically. If crediting is briefly delayed due to network latency, store callbacks or pending payments, please wait or restart the app to refresh your balance.</li>
+          <li><strong>Minors:</strong> Minors should recharge only with the consent and guidance of a guardian. If an accidental purchase occurs, please contact the relevant app store or our support email promptly.</li>
+        </ul>
+
+        <h2>3. Account Binding and Cross-Device Use</h2>
+        <ul>
+          <li><strong>Cloud Binding:</strong> Once signed in, your coin balance and transaction history are bound to your app account and synced through the cloud for cross-device restoration, order verification and customer support.</li>
+          <li><strong>Guest State:</strong> In guest or signed-out mode, your coin balance is associated with the current installation. Uninstalling, clearing app data or changing devices may make the balance unrecoverable.</li>
+          <li><strong>Binding Recommendation:</strong> To avoid losing your balance, we strongly recommend binding a Google account or signing in with email before or while recharging, and keeping your credentials secure. After switching accounts, the displayed balance follows the current account; coins cannot be transferred between accounts.</li>
+        </ul>
+
+        <h2>4. Refunds and Missing Coins</h2>
+        <ul>
+          <li><strong>Refund Policy:</strong> Coins are consumable digital items delivered instantly; delivery is deemed complete once credited. Consumed coins are generally non-refundable. Refund requests are governed by Google Play or Apple App Store policies and should be submitted to the relevant store.</li>
+          <li><strong>Reversal:</strong> If a refund or transaction reversal occurs, we may deduct unconsumed coins or restrict the corresponding benefits, and reserve the right to recover or offset amounts already consumed as permitted by law.</li>
+          <li><strong>Issue Resolution:</strong> If payment succeeded but coins did not arrive, or if you were charged twice or encounter another issue, copy the "Account ID" shown in the app, keep your store order number (e.g., GPA.xxxx), and email support@luopan.app. We will verify and credit the coins or assist accordingly.</li>
+        </ul>
+
+        <h2>5. Risk Notice and Violations</h2>
+        <ul>
+          <li><strong>Prohibited Conduct:</strong> Obtaining coins through stolen payment methods, malicious refunds, fraudulent transactions, bulk account registration, automated scripts, referral abuse or other improper means is strictly prohibited.</li>
+          <li><strong>Enforcement:</strong> If violations are found, we may within a reasonable scope freeze or deduct improperly obtained coins, suspend or terminate related account benefits, and reserve the right to pursue legal liability.</li>
+          <li><strong>No Return Promise:</strong> Coins do not carry value-preservation, appreciation or investment attributes, and the app makes no return promises regarding coins.</li>
+        </ul>
+
+        <h2>6. Updates and Contact</h2>
+        <p>We may update this agreement due to feature changes, product adjustments or legal requirements, and will publish updates in the app or on this page. Continued use of the relevant services after an update constitutes acceptance of the updated agreement.</p>
+        <ul>
+          <li>Operator: <strong>LUOPAN Team</strong></li>
+          <li>Support Email: <strong>support@luopan.app</strong></li>
+          <li>Please include your "Account ID" and Google Play / Apple order number (e.g., GPA.xxxx) so we can verify promptly.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      <span>·</span>
+      <a href="terms.html">服务条款 (Terms of Service)</a>
+      <span>·</span>
+      <a href="auto-renewal.html">自动续费说明 (Auto-Renewal)</a>
+      <span>·</span>
+      <a href="coin-agreement.html">金币充值协议 (Coin Recharge)</a>
+    </div>
+    <div>&copy; 2026 LUOPAN. All rights reserved.</div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+
+    function toggleLanguage() {
+      const zhDiv = document.getElementById('content-zh');
+      const enDiv = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+
+      if (currentLang === 'zh') {
+        zhDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btn.textContent = '切换至中文';
+        currentLang = 'en';
+        document.documentElement.lang = 'en';
+        localStorage.setItem('vedic_coin_lang', 'en');
+      } else {
+        zhDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btn.textContent = 'Switch to English';
+        currentLang = 'zh';
+        document.documentElement.lang = 'zh-CN';
+        localStorage.setItem('vedic_coin_lang', 'zh');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('vedic_coin_lang');
+      const navLang = navigator.language || navigator.userLanguage;
+      if (savedLang === 'en' || (!savedLang && navLang && !navLang.startsWith('zh'))) {
+        toggleLanguage();
+      }
+    });
+  </script>
+</body>
+</html>
