@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户服务协议与免责声明 - 印占星盘（Vedic） | Terms of Service</title>
+  <meta name="description" content="印占星盘（Vedic Astrology / Jyotish）用户服务协议、免责声明、会员订阅与 AI 解读使用规则。">
+  <style>
+    :root {
+      --bg: #F9F7F2;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2C2B;
+      --text-sub: #5C625E;
+      --text-hint: #8D948F;
+      --accent: #556B48;
+      --accent-soft: rgba(85, 107, 72, 0.08);
+      --gold: #B88E3E;
+      --border: rgba(0, 0, 0, 0.08);
+      --header-border: rgba(0, 0, 0, 0.06);
+      --code-bg: #EFECE6;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141615;
+        --card-bg: #1E201F;
+        --text-main: #E5E7E6;
+        --text-sub: #A2A8A4;
+        --text-hint: #6E7571;
+        --accent: #8FA87F;
+        --accent-soft: rgba(143, 168, 127, 0.12);
+        --gold: #D4A857;
+        --border: rgba(255, 255, 255, 0.08);
+        --header-border: rgba(255, 255, 255, 0.06);
+        --code-bg: #272A28;
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--header-border);
+      padding: 16px 24px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      background: linear-gradient(135deg, var(--gold), var(--accent));
+      border-radius: 6px;
+    }
+
+    .lang-btn {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--accent);
+      color: #FFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .meta-tag {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-sub); }
+    ul, ol { margin: 12px 0 18px 24px; color: var(--text-sub); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--text-main); font-weight: 500; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--accent-soft);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    td {
+      color: var(--text-sub);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--header-border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .article-card { padding: 24px 18px; border-radius: 14px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge"></span>
+        <span>印占星盘 · Vedic</span>
+      </a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">Switch to English</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-card">
+
+      <div id="content-zh">
+        <div class="meta">
+          <span class="meta-tag">用户协议</span>
+          <span>最新生效日期：2026 年 12 月 20 日</span>
+          <span>适用应用：印占星盘（Vedic / Jyotish）</span>
+        </div>
+
+        <h1>用户服务协议与免责声明</h1>
+        <div class="subtitle">感谢您选择印占星盘。在使用本应用前，请您务必审慎阅读并充分理解本协议各项条款。</div>
+
+        <div class="highlight-box">
+          <p><strong>核心声明：</strong>本应用提供的印占排盘、分盘、五曜历、大运推算、日签、合盘及 AI 解读服务，均基于传统印占典籍、现代天文历算与恒星黄道（Lahiri）算法生成。所有结果与解读文本<strong>仅作为传统文化研习、哲学思考与个人娱乐参考</strong>，绝不构成医疗、心理、法律、投资或商业决策建议。</p>
+        </div>
+
+        <h2>一、协议主体与适用范围</h2>
+        <p>本《用户服务协议》（以下简称“本协议”）由您（以下亦称“用户”）与 <strong>LUOPAN Team</strong>（以下简称“我们”或“平台”）共同缔结，适用于您下载、安装、注册（如有）、使用及访问由我们提供的 <strong>印占星盘（Vedic Astrology / Jyotish）</strong> 移动应用及相关数字服务。</p>
+        <p>一旦您下载、安装或使用本应用，即视为您已阅读、理解并同意接受本协议及相关《隐私保护政策》的全部约束。若您不同意本协议的任何条款，请立即停止使用并卸载本应用。</p>
+
+        <h2>二、服务内容与技术原则</h2>
+        <p>本应用为用户提供基于经典印占体系与天文算法的数字化工具：</p>
+        <table>
+          <thead>
+            <tr>
+              <th>服务功能</th>
+              <th>算法 / 数据依托</th>
+              <th>服务定位</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>印占排盘与分盘</td>
+              <td>Lahiri 恒星黄道、现代天文星历、北印/南印盘式与 D1/D9/D10 等分盘算法。</td>
+              <td>传统文化研习、个人反思与娱乐参考。</td>
+            </tr>
+            <tr>
+              <td>五曜历、大运与行运</td>
+              <td>Panchanga 五曜历、Vimshottari 大运/小运与行运周期计算。</td>
+              <td>传统历法与经典周期模型的数字化展示。</td>
+            </tr>
+            <tr>
+              <td>日签、档案与合盘</td>
+              <td>基于档案信息与当天天象生成日签，结合双方档案进行合盘与 Ashtakoota 等关系分析。</td>
+              <td>个人状态记录、关系文化研讨与娱乐参考。</td>
+            </tr>
+            <tr>
+              <td>AI 解读与深度报告</td>
+              <td>通过服务端 AI 网关调用大语言模型进行文本生成，受每日配额与内容安全策略约束。</td>
+              <td>提供启发式文化解读，不代表客观真理或宿命结论。</td>
+            </tr>
+            <tr>
+              <td>账号、会员与钱包</td>
+              <td>Google Play / Apple App Store 应用内购买、RevenueCat 与 Supabase 云端服务（具体以应用内提供为准）。</td>
+              <td>会员权益、金币充值、报告解锁与跨设备同步。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>三、四大免责条款</h2>
+        <p>用户明确理解并无条件接受以下免责约定：</p>
+        <ul>
+          <li><strong>非医疗 / 非心理诊疗：</strong>本应用不是医疗机构或心理辅导平台。排盘中的任何星象特征或心理意象均不得替代执业医师、心理咨询师的诊断或治疗方案。</li>
+          <li><strong>非法律仲裁 / 维权建议：</strong>应用内提供的推演与解读不可作为司法争议、民商事仲裁、劳动纠纷的裁决证据或策略支持。</li>
+          <li><strong>非金融 / 商业投资顾问：</strong>流年、财富宫位或运势提示均属文化符号推演，绝不构成买卖股票、加密货币、不动产或创业投资的理财建议。用户因现实财务决策产生的盈亏，平台不承担连带责任。</li>
+          <li><strong>决策自主与风险自担：</strong>任何现实决策的制定与执行完全属于用户个人自由意志范畴。您基于本应用生成的星盘、报告或 AI 解读所采取的行动，由您自行承担全部法律后果与风险。</li>
+        </ul>
+
+        <h2>四、本地数据与云端服务</h2>
+        <p>您的档案与排盘记录默认保存在设备本地沙盒数据库中，您可随时在应用内修改档案，或通过「设置」清除本地数据。</p>
+        <p>当您主动登录账号、使用会员订阅、金币钱包、报告解锁、邀请返利、AI 解读或合盘/报告生成等功能时，我们可能通过 Supabase 等云服务处理账号标识、订单与钱包账本、报告解锁记录、AI 请求及必要的档案上下文，具体规则以《隐私保护政策》为准。涉及第三方处理的信息将按最小必要原则提供。</p>
+
+        <h2>五、VIP 会员、金币与自动续费规则</h2>
+        <ul>
+          <li><strong>支付授权：</strong>应用内订阅及金币充值由 Google Play Billing 或 Apple StoreKit 等官方应用商店结算系统完成扣款。</li>
+          <li><strong>自动续订：</strong>连续订阅将在当前计费周期结束前按所选周期与价格自动续费，除非您在当前周期结束前至少 24 小时在应用商店账户设置中关闭自动续订。</li>
+          <li><strong>取消指引：</strong>Google Play 用户可在「Google Play 商店 &gt; 付款和订阅 &gt; 订阅」中取消；Apple 用户可在系统「设置 &gt; Apple ID &gt; 订阅」中取消。详见《VIP 自动续费服务说明》。</li>
+          <li><strong>恢复购买：</strong>在相同操作系统及同一商店账号下更换设备或重装应用时，可通过应用内「恢复购买」重新校验并恢复已购权益。</li>
+          <li><strong>退款政策：</strong>充值、订阅与退款均受 Google Play / Apple App Store 官方规则约束。</li>
+          <li><strong>金币属性：</strong>金币为应用内消耗型虚拟道具，仅用于解锁报告、深度解读等增值服务，不可提现、转让或兑换为法定货币。如参与邀请返利活动，返利余额与金币分属不同账户体系，以活动规则为准。</li>
+        </ul>
+
+        <h2>六、生成式 AI 使用准则</h2>
+        <ul>
+          <li><strong>真实认知：</strong>生成式 AI 具有概率性与随机性，AI 提供的解读文本不代表客观真理、权威宿命论断或专业建议。</li>
+          <li><strong>合规使用：</strong>严禁输入涉及违法、暴力、色情、仇恨、侵权或诈骗的提示词，亦不得利用 AI 功能侵害他人合法权益。</li>
+          <li><strong>反馈渠道：</strong>若 AI 生成内容存在错误、不适或不当之处，您可重新生成或通过 <strong>support@luopan.app</strong> 向我们反馈，我们将在合理范围内核查处理。</li>
+        </ul>
+
+        <h2>七、知识产权与用户行为准则</h2>
+        <p>本应用的程序代码、算法模型、界面设计、文字内容、音效及商标徽标等知识产权归 <strong>LUOPAN Team</strong> 所有。未经授权，禁止反向工程、反编译、批量爬取、商业二次封装、镜像分发或利用本应用从事违法违规活动。</p>
+
+        <h2>八、未成年人保护</h2>
+        <p>本应用主要面向具备完全民事行为能力、能够理性区分文化符号与现实生活的成年受众。未成年人应在监护人指导和监督下使用，不应沉迷或依据算法结论作出重大现实决策。</p>
+
+        <h2>九、协议的变更与终止</h2>
+        <p>我们可能根据法律法规变化或产品功能迭代对本协议进行修订，更新后的协议将在本页面及应用内显著位置公布。若您在本协议更新后继续使用本服务，即视为接受经修订的协议内容。</p>
+        <p>如您违反本协议或相关法律法规，我们有权视情况采取限制功能、暂停或终止服务等措施。</p>
+
+        <h2>十、法律管辖与联系支持</h2>
+        <p>本协议的订立、生效、解释与争议解决适用中华人民共和国法律（不含冲突法规则）。因本协议引起的争议，各方应先友好协商；协商不成的，提交平台开发者住所地有管辖权的人民法院解决。</p>
+        <ul>
+          <li>运营团队：<strong>LUOPAN Team</strong></li>
+          <li>服务邮箱：<strong>support@luopan.app</strong></li>
+        </ul>
+      </div>
+
+      <div id="content-en" style="display: none;">
+        <div class="meta">
+          <span class="meta-tag">Terms of Service</span>
+          <span>Last Updated: December 20, 2026</span>
+          <span>Applicable App: Vedic Astrology (Vedic / Jyotish)</span>
+        </div>
+
+        <h1>User Agreement &amp; Terms of Service</h1>
+        <div class="subtitle">Thank you for choosing Vedic Astrology. Please read and understand these terms carefully before using the app.</div>
+
+        <div class="highlight-box">
+          <p><strong>Fundamental Disclaimer:</strong> The Vedic chart calculations, divisional charts, Panchanga, Vimshottari Dashas, daily insights, compatibility analysis and AI interpretations provided by this app are generated from traditional Jyotish principles, astronomical ephemeris algorithms and the Lahiri sidereal zodiac. All outputs are <strong>for cultural study, philosophical reflection and personal entertainment only</strong>, and do not constitute medical, psychological, legal, investment or business advice.</p>
+        </div>
+
+        <h2>1. Parties &amp; Scope</h2>
+        <p>These Terms of Service ("Terms") form an agreement between you ("User") and <strong>LUOPAN Team</strong> ("we", "us" or "Platform") governing your access to and use of the <strong>Vedic Astrology (Vedic / Jyotish)</strong> mobile application and related services.</p>
+        <p>By downloading, installing or using the app, you acknowledge that you have read, understood and agreed to be bound by these Terms and our Privacy Policy. If you do not agree, please stop using and uninstall the app immediately.</p>
+
+        <h2>2. Services &amp; Calculation Principles</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Underlying Engine</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Vedic Charts &amp; Divisional Charts</td>
+              <td>Lahiri sidereal zodiac, astronomical ephemeris, North/South Indian chart styles and D1/D9/D10 divisional chart calculations.</td>
+              <td>Cultural study, self-reflection and entertainment.</td>
+            </tr>
+            <tr>
+              <td>Panchanga, Dashas &amp; Transits</td>
+              <td>Panchanga calculations, Vimshottari Mahadasha/Antardasha and planetary transit cycles.</td>
+              <td>Digital presentation of classical calendar and cycle models.</td>
+            </tr>
+            <tr>
+              <td>Daily Insights, Profiles &amp; Compatibility</td>
+              <td>Daily insights based on profiles and current sky positions; compatibility analysis including Ashtakoota and related methods.</td>
+              <td>Personal status journaling, relationship study and entertainment.</td>
+            </tr>
+            <tr>
+              <td>AI Interpretations &amp; Reports</td>
+              <td>Large language models invoked through our server-side AI gateway, subject to daily quotas and safety controls.</td>
+              <td>Heuristic cultural interpretation, not objective truth or fatalistic conclusions.</td>
+            </tr>
+            <tr>
+              <td>Account, VIP &amp; Wallet</td>
+              <td>Google Play / Apple App Store in-app purchases, RevenueCat and Supabase cloud services (as available in the app).</td>
+              <td>Membership benefits, coin top-ups, report unlocks and cross-device access.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>3. Critical Disclaimers</h2>
+        <ul>
+          <li><strong>No Medical or Psychological Diagnosis:</strong> The app is not a medical or mental health service. Chart factors and interpretations are not a substitute for licensed professional diagnosis or treatment.</li>
+          <li><strong>No Legal Advice:</strong> Interpretations cannot be used as evidence or strategy in litigation, arbitration or labour disputes.</li>
+          <li><strong>No Financial or Investment Advice:</strong> Transit, wealth-house or fortune descriptions are cultural metaphors and never constitute advice to trade securities, cryptocurrency, real estate or businesses. You bear all financial risks.</li>
+          <li><strong>Autonomous Decisions:</strong> Your real-world decisions remain entirely your own. You are solely responsible for actions taken based on charts, reports or AI interpretations from the app.</li>
+        </ul>
+
+        <h2>4. Local Data &amp; Cloud Services</h2>
+        <p>Your profiles and chart records are stored by default in the device's local sandbox database. You may edit or clear local data in the app at any time.</p>
+        <p>When you voluntarily sign in, subscribe to VIP, use the coin wallet, unlock reports, participate in referral rewards or use AI interpretation, compatibility and report generation, we may process account identifiers, orders and wallet ledgers, unlock records, AI requests and necessary profile context through Supabase and related service providers. Please see the Privacy Policy for details.</p>
+
+        <h2>5. VIP Subscriptions, Coins &amp; Auto-Renewal</h2>
+        <ul>
+          <li><strong>Payment:</strong> In-app subscriptions and coin purchases are billed by official app store systems such as Google Play Billing or Apple StoreKit.</li>
+          <li><strong>Auto-Renewal:</strong> Recurring subscriptions renew automatically at the selected period and price unless cancelled at least 24 hours before the end of the current billing cycle in your app store account settings.</li>
+          <li><strong>Cancellation:</strong> Google Play users may cancel via Google Play Store &gt; Payments &amp; Subscriptions &gt; Subscriptions; Apple users may cancel via Settings &gt; Apple ID &gt; Subscriptions. See the VIP Auto-Renewal Terms for details.</li>
+          <li><strong>Restore Purchases:</strong> On the same platform and store account, you may use "Restore Purchases" in the app to restore active entitlements after reinstalling or changing devices.</li>
+          <li><strong>Refunds:</strong> Purchases, subscriptions and refunds are subject to Google Play / Apple App Store policies.</li>
+          <li><strong>Coins:</strong> Coins are consumable in-app virtual items for reports, in-depth readings and similar services. They cannot be withdrawn, transferred or exchanged for fiat currency. Referral rebates, if available, are separate from coins and governed by the applicable campaign rules.</li>
+        </ul>
+
+        <h2>6. Generative AI Guidelines</h2>
+        <ul>
+          <li><strong>Understanding Outputs:</strong> Generative AI is probabilistic. AI interpretations are not objective truth, authoritative destiny claims or professional advice.</li>
+          <li><strong>Acceptable Use:</strong> You must not submit prompts involving illegal, violent, sexual, hateful, infringing or fraudulent content, or use AI features to harm others' rights.</li>
+          <li><strong>Feedback:</strong> If an AI output is inaccurate, uncomfortable or inappropriate, you may regenerate it or contact <strong>support@luopan.app</strong>. We will review and handle reports within a reasonable scope.</li>
+        </ul>
+
+        <h2>7. Intellectual Property &amp; Acceptable Use</h2>
+        <p>All source code, algorithm models, UI designs, text, audio effects and trademarks in the app belong to <strong>LUOPAN Team</strong>. Unauthorized reverse engineering, decompiling, scraping, commercial repackaging, mirroring or unlawful use is prohibited.</p>
+
+        <h2>8. Minors</h2>
+        <p>The app is intended primarily for adults capable of distinguishing cultural metaphors from reality. Minors should use the app only under the guidance and supervision of a guardian and should not rely on algorithmic outputs for major decisions.</p>
+
+        <h2>9. Changes &amp; Termination</h2>
+        <p>We may revise these Terms to reflect legal or product changes. Updated Terms will be published on this page and in the app. Continued use after the update constitutes acceptance of the revised Terms. We may restrict, suspend or terminate services if you violate these Terms or applicable law.</p>
+
+        <h2>10. Governing Law &amp; Contact</h2>
+        <p>These Terms are governed by the laws of the People's Republic of China (excluding conflict-of-law rules). Disputes shall first be resolved through friendly negotiation; failing that, they shall be submitted to a competent court at the developer's domicile.</p>
+        <ul>
+          <li>Operator: <strong>LUOPAN Team</strong></li>
+          <li>Support Email: <strong>support@luopan.app</strong></li>
+        </ul>
+      </div>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      <span>·</span>
+      <a href="terms.html">服务条款 (Terms of Service)</a>
+      <span>·</span>
+      <a href="auto-renewal.html">自动续费说明 (Auto-Renewal)</a>
+    </div>
+    <div>&copy; 2026 LUOPAN. All rights reserved.</div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+
+    function toggleLanguage() {
+      const zhDiv = document.getElementById('content-zh');
+      const enDiv = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+
+      if (currentLang === 'zh') {
+        zhDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btn.textContent = '切换至中文';
+        currentLang = 'en';
+        document.documentElement.lang = 'en';
+        localStorage.setItem('vedic_terms_lang', 'en');
+      } else {
+        zhDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btn.textContent = 'Switch to English';
+        currentLang = 'zh';
+        document.documentElement.lang = 'zh-CN';
+        localStorage.setItem('vedic_terms_lang', 'zh');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('vedic_terms_lang');
+      const browserLang = navigator.language || navigator.userLanguage;
+      if (savedLang === 'en' || (!savedLang && browserLang && !browserLang.startsWith('zh'))) {
+        toggleLanguage();
+      }
+    });
+  </script>
+
+</body>
+</html>

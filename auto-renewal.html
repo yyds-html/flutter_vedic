@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>VIP 会员自动续费服务说明 - 印占星盘（Vedic） | VIP Auto-Renewal Terms</title>
+  <meta name="description" content="印占星盘（Vedic）VIP 会员自动续费规则、扣款说明、取消订阅与恢复购买指引。">
+  <style>
+    :root {
+      --bg: #F9F7F2;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2C2B;
+      --text-sub: #5C625E;
+      --text-hint: #8D948F;
+      --accent: #556B48;
+      --accent-soft: rgba(85, 107, 72, 0.08);
+      --gold: #B88E3E;
+      --border: rgba(0, 0, 0, 0.08);
+      --header-border: rgba(0, 0, 0, 0.06);
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141615;
+        --card-bg: #1E201F;
+        --text-main: #E5E7E6;
+        --text-sub: #A2A8A4;
+        --text-hint: #6E7571;
+        --accent: #8FA87F;
+        --accent-soft: rgba(143, 168, 127, 0.12);
+        --gold: #D4A857;
+        --border: rgba(255, 255, 255, 0.08);
+        --header-border: rgba(255, 255, 255, 0.06);
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--header-border);
+      padding: 16px 24px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      background: linear-gradient(135deg, var(--gold), var(--accent));
+      border-radius: 6px;
+    }
+
+    .lang-btn {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--accent);
+      color: #FFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .meta-tag {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-sub); }
+    ul, ol { margin: 12px 0 18px 24px; color: var(--text-sub); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--text-main); font-weight: 500; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--header-border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .article-card { padding: 24px 18px; border-radius: 14px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge"></span>
+        <span>印占星盘 · Vedic</span>
+      </a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">Switch to English</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-card">
+
+      <div id="content-zh">
+        <div class="meta">
+          <span class="meta-tag">增值服务条款</span>
+          <span>生效日期：2026 年 12 月 20 日</span>
+          <span>适用应用：印占星盘（Vedic / Jyotish）</span>
+        </div>
+
+        <h1>VIP 会员自动续费服务说明</h1>
+        <div class="subtitle">本说明是《用户服务协议》的组成部分，用于说明印占星盘 VIP 订阅的计费、续订、取消与恢复规则。</div>
+
+        <div class="highlight-box">
+          <p><strong>重要提示：</strong>若您确认购买连续订阅 VIP 服务，即表示您授权对应应用商店从您的商店账户中按周期自动扣款。您可以随时在 Google Play 或 Apple App Store 的订阅设置中取消自动续费。</p>
+        </div>
+
+        <h2>一、订阅服务概述</h2>
+        <p>为满足用户对印占排盘、AI 深度解读、专属报告与流年推演等增值功能的需求，我们提供以下 VIP 订阅或会员通行证方案，具体价格、周期与权益以应用内购买页面展示为准：</p>
+        <ul>
+          <li><strong>月度 VIP 订阅（连续包月）：</strong>计费周期为 1 个自然月；</li>
+          <li><strong>年度 VIP 订阅（连续包年）：</strong>计费周期为 1 个公历年；</li>
+          <li><strong>其他周期会员通行证：</strong>如 1 日、1 个月、3 个月或 12 个月等非自动续费或活动方案，以购买界面标注为准。</li>
+        </ul>
+
+        <h2>二、自动扣款与续订机制</h2>
+        <ul>
+          <li><strong>扣款渠道：</strong>所有付费流程均由官方应用商店（Google Play Billing 或 Apple App Store）托管，本应用不会收集或留存您的银行卡号、支付密码等金融凭证。</li>
+          <li><strong>计费时间：</strong>订阅将在当前计费周期结束前 24 小时内自动发起续费扣款；扣款成功后，会员权益自动顺延对应周期。</li>
+          <li><strong>扣款失败：</strong>若因余额不足、支付方式失效或账户异常导致扣款失败，应用商店将依据其宽限期政策重试；宽限期结束后仍未成功的，VIP 权益将暂停。</li>
+          <li><strong>价格调整：</strong>如订阅价格发生变化，应用商店将按平台规则提前通知并征得您的同意。</li>
+        </ul>
+
+        <h2>三、如何取消自动续费</h2>
+        <p>如需终止自动续订，请在当前计费周期结束前至少 24 小时按以下步骤操作（临期取消可能仍会产生下一周期扣款）：</p>
+        <p><strong>Android（Google Play）用户：</strong></p>
+        <ol>
+          <li>打开 Android 设备上的 <strong>Google Play 商店</strong>；</li>
+          <li>点击右上角<strong>个人头像</strong>；</li>
+          <li>进入「<strong>付款和订阅</strong>」&gt;「<strong>订阅</strong>」；</li>
+          <li>找到 <strong>印占星盘</strong> 及对应订阅；</li>
+          <li>点击「<strong>取消订阅</strong>」并按屏幕提示确认。</li>
+        </ol>
+        <p><strong>iOS（Apple App Store）用户：</strong></p>
+        <ol>
+          <li>打开 iPhone / iPad 的「<strong>设置</strong>」；</li>
+          <li>点击顶部「<strong>Apple ID / 个人头像</strong>」；</li>
+          <li>进入「<strong>订阅</strong>」；</li>
+          <li>在有效订阅列表中选中 <strong>印占星盘</strong>；</li>
+          <li>点击「<strong>取消订阅</strong>」按提示确认。</li>
+        </ol>
+
+        <h2>四、恢复购买与跨设备使用</h2>
+        <p>当您更换同一操作系统下的设备或重新安装应用后，可登录同一个 Google Play 或 Apple ID 账号，在应用内 VIP 页面点击「恢复购买」，校验并恢复已购买且仍在有效期内的会员权益。如已绑定应用账号，权益也可通过账号同步。</p>
+
+        <h2>五、退款政策</h2>
+        <p>应用内购买、订阅扣款与退款均受 Google Play 或 Apple App Store 官方政策约束。如需退款，请直接向对应应用商店提交申请。取消订阅后，您在已付费的剩余有效期内仍可继续使用对应 VIP 权益，直至当期自然结束。</p>
+
+        <h2>六、联系我们</h2>
+        <p>如您在订阅、续费、恢复购买或账单方面遇到问题，请通过以下方式联系我们：</p>
+        <ul>
+          <li>运营团队：<strong>LUOPAN Team</strong></li>
+          <li>客服邮箱：<strong>support@luopan.app</strong></li>
+          <li>请保留 Google Play / Apple 订单号（如 GPA.xxxx），以便我们协助核对。</li>
+        </ul>
+      </div>
+
+      <div id="content-en" style="display: none;">
+        <div class="meta">
+          <span class="meta-tag">Subscription Terms</span>
+          <span>Effective Date: December 20, 2026</span>
+          <span>Applicable App: Vedic Astrology (Vedic / Jyotish)</span>
+        </div>
+
+        <h1>VIP Auto-Renewal Subscription Terms</h1>
+        <div class="subtitle">These terms form part of the User Agreement and explain billing, renewal, cancellation and restoration for Vedic Astrology VIP subscriptions.</div>
+
+        <div class="highlight-box">
+          <p><strong>Important:</strong> By confirming a recurring VIP subscription, you authorize the relevant official app store to charge your store account for subsequent billing cycles. You can cancel auto-renewal at any time in Google Play or Apple App Store settings.</p>
+        </div>
+
+        <h2>1. Subscription Overview</h2>
+        <p>To provide advanced Vedic chart features, in-depth AI interpretations, reports and transit insights, we offer VIP subscriptions or membership passes. Prices, periods and benefits are subject to the in-app purchase page:</p>
+        <ul>
+          <li><strong>Monthly VIP Subscription:</strong> Billed every calendar month;</li>
+          <li><strong>Annual VIP Subscription:</strong> Billed every calendar year;</li>
+          <li><strong>Other Membership Passes:</strong> Such as 1-day, 1-month, 3-month or 12-month plans; whether auto-renewing depends on the purchase screen.</li>
+        </ul>
+
+        <h2>2. Billing &amp; Renewal</h2>
+        <ul>
+          <li><strong>Billing Platform:</strong> All payments are handled by official app stores (Google Play Billing or Apple App Store). The app does not collect or store your card number or payment password.</li>
+          <li><strong>Charge Timing:</strong> Renewal charges occur within 24 hours before the end of the current billing cycle. Upon successful payment, benefits extend automatically.</li>
+          <li><strong>Failed Billing:</strong> If a charge fails due to insufficient funds or invalid payment methods, the app store may retry under its grace-period policy. VIP benefits may be suspended if payment remains unsuccessful after the grace period.</li>
+          <li><strong>Price Changes:</strong> If subscription prices change, the app store will notify you and obtain consent according to platform rules.</li>
+        </ul>
+
+        <h2>3. How to Cancel Auto-Renewal</h2>
+        <p>To avoid renewal charges, cancel at least 24 hours before the end of the current billing cycle (late cancellation may still result in a charge for the next period):</p>
+        <p><strong>Android (Google Play):</strong></p>
+        <ol>
+          <li>Open the <strong>Google Play Store</strong>;</li>
+          <li>Tap your <strong>profile icon</strong> at the top right;</li>
+          <li>Go to <strong>Payments &amp; Subscriptions</strong> &gt; <strong>Subscriptions</strong>;</li>
+          <li>Select <strong>Vedic Astrology</strong> and the relevant subscription;</li>
+          <li>Tap <strong>Cancel Subscription</strong> and follow the prompts.</li>
+        </ol>
+        <p><strong>iOS (Apple App Store):</strong></p>
+        <ol>
+          <li>Open device <strong>Settings</strong>;</li>
+          <li>Tap your <strong>Apple ID / profile</strong> at the top;</li>
+          <li>Tap <strong>Subscriptions</strong>;</li>
+          <li>Select <strong>Vedic Astrology</strong>;</li>
+          <li>Tap <strong>Cancel Subscription</strong> and confirm.</li>
+        </ol>
+
+        <h2>4. Restoring Purchases</h2>
+        <p>After changing devices on the same platform or reinstalling the app, sign in to the same Google Play or Apple ID account and tap "Restore Purchases" in the VIP page to restore active entitlements. If you have bound an app account, benefits may also sync through that account.</p>
+
+        <h2>5. Refund Policy</h2>
+        <p>Purchases and refunds are governed by Google Play or Apple App Store policies. Please submit refund requests directly to the relevant app store. After cancelling a subscription, you can continue to enjoy the paid benefits until the end of the current period.</p>
+
+        <h2>6. Contact</h2>
+        <ul>
+          <li>Operator: <strong>LUOPAN Team</strong></li>
+          <li>Support Email: <strong>support@luopan.app</strong></li>
+          <li>Please keep your Google Play / Apple order number (e.g., GPA.xxxx) for assistance.</li>
+        </ul>
+      </div>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      <span>·</span>
+      <a href="terms.html">服务条款 (Terms of Service)</a>
+      <span>·</span>
+      <a href="auto-renewal.html">自动续费说明 (Auto-Renewal)</a>
+    </div>
+    <div>&copy; 2026 LUOPAN. All rights reserved.</div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+
+    function toggleLanguage() {
+      const zhDiv = document.getElementById('content-zh');
+      const enDiv = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+
+      if (currentLang === 'zh') {
+        zhDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btn.textContent = '切换至中文';
+        currentLang = 'en';
+        document.documentElement.lang = 'en';
+        localStorage.setItem('vedic_auto_lang', 'en');
+      } else {
+        zhDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btn.textContent = 'Switch to English';
+        currentLang = 'zh';
+        document.documentElement.lang = 'zh-CN';
+        localStorage.setItem('vedic_auto_lang', 'zh');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('vedic_auto_lang');
+      const browserLang = navigator.language || navigator.userLanguage;
+      if (savedLang === 'en' || (!savedLang && browserLang && !browserLang.startsWith('zh'))) {
+        toggleLanguage();
+      }
+    });
+  </script>
+
+</body>
+</html>

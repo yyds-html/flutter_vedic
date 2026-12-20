@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私保护政策 - 印占星盘（Vedic） | Privacy Policy</title>
+  <meta name="description" content="印占星盘（Vedic Astrology / Jyotish）隐私保护政策，说明本地档案、云端账号、会员钱包、AI 解读与第三方服务的数据处理规则。">
+  <style>
+    :root {
+      --bg: #F9F7F2;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2C2B;
+      --text-sub: #5C625E;
+      --text-hint: #8D948F;
+      --accent: #556B48;
+      --accent-soft: rgba(85, 107, 72, 0.08);
+      --gold: #B88E3E;
+      --border: rgba(0, 0, 0, 0.08);
+      --header-border: rgba(0, 0, 0, 0.06);
+      --code-bg: #EFECE6;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141615;
+        --card-bg: #1E201F;
+        --text-main: #E5E7E6;
+        --text-sub: #A2A8A4;
+        --text-hint: #6E7571;
+        --accent: #8FA87F;
+        --accent-soft: rgba(143, 168, 127, 0.12);
+        --gold: #D4A857;
+        --border: rgba(255, 255, 255, 0.08);
+        --header-border: rgba(255, 255, 255, 0.06);
+        --code-bg: #272A28;
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--header-border);
+      padding: 16px 24px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      background: linear-gradient(135deg, var(--gold), var(--accent));
+      border-radius: 6px;
+    }
+
+    .lang-btn {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--accent);
+      color: #FFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .meta-tag {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-sub); }
+    ul, ol { margin: 12px 0 18px 24px; color: var(--text-sub); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--text-main); font-weight: 500; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--accent-soft);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    td {
+      color: var(--text-sub);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--header-border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .article-card { padding: 24px 18px; border-radius: 14px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge"></span>
+        <span>印占星盘 · Vedic</span>
+      </a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">Switch to English</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-card">
+
+      <div id="content-zh">
+        <div class="meta">
+          <span class="meta-tag">隐私政策</span>
+          <span>最新生效日期：2026 年 12 月 20 日</span>
+          <span>适用应用：印占星盘（Vedic / Jyotish）</span>
+        </div>
+
+        <h1>隐私保护政策</h1>
+        <div class="subtitle">我们尊重并保护每一位使用者的隐私。本政策说明印占星盘如何处理您的本地数据、账号信息与云端服务数据。</div>
+
+        <div class="highlight-box">
+          <p><strong>核心承诺：</strong>本应用采用「本地优先」设计，您的档案与排盘记录默认保存在设备本地。仅在您主动登录或使用会员、钱包、报告、邀请返利、AI 解读等云端功能时，我们才会处理必要信息；我们不会向第三方出售您的个人信息。AI 解读会把完成请求所需的上下文发送至服务端与模型服务商处理，详情见下文。</p>
+        </div>
+
+        <h2>一、适用范围</h2>
+        <p>本隐私政策适用于由 <strong>LUOPAN Team</strong> 开发并运营的 <strong>印占星盘（Vedic Astrology / Jyotish）</strong> 移动应用。如您对本政策或数据处理有疑问，可通过 <strong>support@luopan.app</strong> 联系我们。</p>
+
+        <h2>二、我们处理的信息与存储方式</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>信息类别</th>
+              <th>具体内容</th>
+              <th>处理方式与存储位置</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>档案与排盘数据</td>
+              <td>姓名或代号、性别、出生日期与时间、出生地及经纬度、档案备注、个人状态等。</td>
+              <td><strong>默认本地存储</strong>于设备沙盒数据库（tostore/SQLite）。当您主动使用 AI 解读、合盘或报告生成时，完成请求所需的姓名、盘面摘要、个人状态等上下文会通过 HTTPS 发送至服务端处理。</td>
+            </tr>
+            <tr>
+              <td>账号与登录信息</td>
+              <td>邮箱地址、Google 账号标识及身份凭证、Supabase 用户 ID、登录方式。</td>
+              <td>仅在您主动注册或登录时，由 <strong>Supabase Auth</strong> 及 Google 登录服务处理，用于身份验证、权益恢复与账号安全。</td>
+            </tr>
+            <tr>
+              <td>会员、金币与交易</td>
+              <td>会员类型与到期时间、金币余额、交易流水、订单或收据标识、RevenueCat 客户标识。</td>
+              <td>由 Google Play Billing / Apple StoreKit、<strong>RevenueCat</strong> 与 <strong>Supabase</strong> 处理，用于发放权益、充值到账、对账、退款与反作弊。</td>
+            </tr>
+            <tr>
+              <td>报告解锁与 AI 请求</td>
+              <td>报告解锁记录与盘面事实指纹、提问内容、盘面摘要、个人状态、AI 生成内容与每日配额记录。</td>
+              <td>通过 <strong>Supabase Edge Functions（AI 网关）</strong> 发送至 <strong>Google Gemini API</strong> 等模型服务商生成文本，并用于配额限制、内容安全与故障排查。</td>
+            </tr>
+            <tr>
+              <td>邀请与风控信息（如参与）</td>
+              <td>邀请码、绑定关系、返利与提现申请记录；填写邀请码时客户端生成的随机安装 ID 的不可逆 HMAC。</td>
+              <td>由 <strong>Supabase</strong> 处理，用于邀请奖励、活动风控与异常多账号识别。该 HMAC 不是硬件设备标识；我们不采集 IMEI、IDFA、MAC 地址或通讯录。</td>
+            </tr>
+            <tr>
+              <td>服务日志与网络信息</td>
+              <td>请求时间、IP 地址、网络状态、错误日志、配额计数等。</td>
+              <td>用于安全风控、防滥用、每日额度限制与故障排查，按最小必要原则在服务端日志中保存。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>三、系统权限说明</h2>
+        <ul>
+          <li><strong>网络权限（INTERNET / ACCESS_NETWORK_STATE）</strong>：用于登录、会员与钱包校验、AI 解读、报告生成与云端数据同步。</li>
+          <li><strong>相册写入权限（iOS，仅在主动保存图片时）</strong>：当您主动导出或保存星盘长图时，系统可能请求相册写入授权；应用不会读取或扫描您相册中的其他照片。</li>
+          <li><strong>无敏感权限：</strong>本应用不申请 GPS 精确地理位置、相机、麦克风、通讯录等敏感权限。出生地坐标来自您手动选择或填写的信息。</li>
+        </ul>
+
+        <h2>四、第三方服务与数据共享</h2>
+        <p>为实现上述功能，我们会在必要范围内使用以下第三方服务，不会出售您的个人信息：</p>
+        <ul>
+          <li><strong>Supabase</strong>：提供账号认证、数据库、对象存储及 Edge Functions（包括 AI 网关、钱包与邀请服务）。</li>
+          <li><strong>Google Play Billing / Apple StoreKit 与 RevenueCat</strong>：处理应用内购买、订阅状态校验与恢复购买。</li>
+          <li><strong>Google Gemini API</strong>：在您主动使用 AI 解读、顾问对话或报告生成时，接收完成请求所需的提示词与盘面上下文并生成文本。</li>
+          <li><strong>Google 登录与系统分享面板</strong>：仅在您主动选择 Google 登录或分享内容时参与相应流程。</li>
+        </ul>
+        <p>AI 功能请求可能包含您主动提供的姓名、出生信息、盘面摘要、个人状态与问题文本，请勿在提问中提交身份证号、银行卡号、密码等敏感个人信息。</p>
+
+        <h2>五、存储、安全与跨境处理</h2>
+        <p>本地数据保存在您的设备沙盒中；云端数据存储于 Supabase 及相应服务商托管的服务器区域，可能涉及数据跨境传输。我们通过 HTTPS 加密传输、访问控制、最小权限与合理的技术措施保护数据安全，但互联网环境不存在绝对安全，请您妥善保管账号凭证。</p>
+
+        <h2>六、您的数据控制与删除权利</h2>
+        <ul>
+          <li><strong>查看与修改：</strong>您可随时在应用内「我的档案」中查看、编辑或删除本地档案信息。</li>
+          <li><strong>清除本地数据：</strong>在「设置」中使用「清除数据」或「归零重始」，可永久抹除设备沙盒内的本地档案与记录。</li>
+          <li><strong>云端账号与数据删除：</strong>如您希望查询、更正或删除已登录账号及云端数据，请使用注册邮箱向 <strong>support@luopan.app</strong> 提交申请。我们将在核验身份后处理；退出登录不会自动删除云端账号与数据。</li>
+          <li><strong>保留期限：</strong>为履行订单结算、财务审计、退款冲正与反作弊义务，部分交易流水与钱包/返利账本记录可能在法律法规允许的期限内继续保留。账号删除后不可恢复。</li>
+        </ul>
+
+        <h2>七、未成年人隐私保护</h2>
+        <p>本应用主要面向对传统历法、天文与印占文化感兴趣的成年受众。我们不会在知情情况下收集 13 周岁（或您所在地区规定的同等年龄）以下儿童的个人信息。若您发现未成年人未经监护人同意提供了信息，请联系我们协助删除。</p>
+
+        <h2>八、本政策的变更</h2>
+        <p>我们可能根据法律法规或功能变化更新本隐私政策。重大变更将在本页面及应用内显著位置公布并更新生效日期。若您在更新后继续使用本应用，即视为知晓并接受更新后的政策。</p>
+
+        <h2>九、联系我们</h2>
+        <ul>
+          <li>开发者团队：<strong>LUOPAN Team</strong></li>
+          <li>联系邮箱：<strong>support@luopan.app</strong></li>
+        </ul>
+      </div>
+
+      <div id="content-en" style="display: none;">
+        <div class="meta">
+          <span class="meta-tag">Privacy Policy</span>
+          <span>Last Updated: December 20, 2026</span>
+          <span>Applicable App: Vedic Astrology (Vedic / Jyotish)</span>
+        </div>
+
+        <h1>Privacy Policy</h1>
+        <div class="subtitle">We respect and protect your privacy. This policy explains how Vedic Astrology handles local data, account information and cloud service data.</div>
+
+        <div class="highlight-box">
+          <p><strong>Core Commitment:</strong> The app follows a local-first design. Your profiles and chart records are stored locally by default. We process necessary information only when you voluntarily sign in or use cloud features such as VIP membership, wallet, reports, referral rewards or AI interpretation. We do not sell your personal information. AI interpretations send the context required to process your request to our server and model provider as described below.</p>
+        </div>
+
+        <h2>1. Scope</h2>
+        <p>This Privacy Policy applies to the <strong>Vedic Astrology (Vedic / Jyotish)</strong> mobile application developed and operated by <strong>LUOPAN Team</strong>. If you have questions about this policy or data processing, contact us at <strong>support@luopan.app</strong>.</p>
+
+        <h2>2. Information We Process &amp; How It Is Stored</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Details</th>
+              <th>Processing &amp; Storage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Profile &amp; Chart Data</td>
+              <td>Name or alias, gender, birth date and time, birthplace and coordinates, profile notes and personal status.</td>
+              <td><strong>Stored locally by default</strong> in the device sandbox database (tostore/SQLite). When you voluntarily use AI interpretation, compatibility or report generation, necessary context such as name, chart summary and personal status is sent over HTTPS to our server for processing.</td>
+            </tr>
+            <tr>
+              <td>Account &amp; Login Information</td>
+              <td>Email address, Google account identifier and credentials, Supabase user ID and sign-in method.</td>
+              <td>Processed by <strong>Supabase Auth</strong> and Google Sign-In only when you register or sign in, for authentication, entitlement recovery and account security.</td>
+            </tr>
+            <tr>
+              <td>VIP, Coins &amp; Transactions</td>
+              <td>Membership type and expiry, coin balance, transaction history, order or receipt identifiers, RevenueCat customer ID.</td>
+              <td>Processed by Google Play Billing / Apple StoreKit, <strong>RevenueCat</strong> and <strong>Supabase</strong> to grant entitlements, credit coins, reconcile orders, handle refunds and prevent abuse.</td>
+            </tr>
+            <tr>
+              <td>Report Unlocks &amp; AI Requests</td>
+              <td>Report unlock records and chart-fact fingerprints, questions, chart summaries, personal status, AI-generated text and daily quota records.</td>
+              <td>Sent through <strong>Supabase Edge Functions (AI gateway)</strong> to model providers such as <strong>Google Gemini API</strong> to generate text, and used for quota limits, content safety and troubleshooting.</td>
+            </tr>
+            <tr>
+              <td>Referral &amp; Risk Control (if used)</td>
+              <td>Invite code, binding relationship, referral and withdrawal records; an irreversible HMAC of a random install ID generated on the client when an invite code is entered.</td>
+              <td>Processed by <strong>Supabase</strong> for referral rewards, campaign risk control and detecting abnormal multiple accounts. The HMAC is not a hardware identifier; we do not collect IMEI, IDFA, MAC addresses or contacts.</td>
+            </tr>
+            <tr>
+              <td>Service Logs &amp; Network Data</td>
+              <td>Request time, IP address, network status, error logs and quota counters.</td>
+              <td>Used for security, abuse prevention, daily quota enforcement and troubleshooting, retained in server logs only as necessary.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>3. Permissions</h2>
+        <ul>
+          <li><strong>Network (INTERNET / ACCESS_NETWORK_STATE):</strong> For sign-in, membership and wallet verification, AI interpretation, report generation and cloud sync.</li>
+          <li><strong>Photo Library Addition (iOS, only when you save an image):</strong> Requested when you explicitly export or save a chart image. We do not read or scan other photos in your library.</li>
+          <li><strong>No Sensitive Permissions:</strong> We do not request GPS location, camera, microphone or contacts. Birthplace coordinates come from information you manually select or enter.</li>
+        </ul>
+
+        <h2>4. Third-Party Services &amp; Sharing</h2>
+        <p>We use the following service providers only as necessary and do not sell your personal information:</p>
+        <ul>
+          <li><strong>Supabase</strong>: authentication, database, object storage and Edge Functions (including AI gateway, wallet and referral services).</li>
+          <li><strong>Google Play Billing / Apple StoreKit and RevenueCat</strong>: in-app purchases, subscription validation and purchase restoration.</li>
+          <li><strong>Google Gemini API</strong>: receives prompts and chart context needed to generate text when you voluntarily use AI interpretation, advisor chat or report generation.</li>
+          <li><strong>Google Sign-In and system share sheet</strong>: involved only when you choose to sign in with Google or share content.</li>
+        </ul>
+        <p>AI requests may contain the name, birth information, chart summary, personal status and question text you voluntarily provide. Please do not submit ID numbers, bank card numbers, passwords or other sensitive personal information in prompts.</p>
+
+        <h2>5. Storage, Security &amp; Cross-Border Processing</h2>
+        <p>Local data is stored in your device sandbox. Cloud data is hosted on Supabase and related provider infrastructure, which may involve cross-border transfers. We use HTTPS encryption, access controls, least-privilege practices and reasonable technical measures to protect data. No internet environment is absolutely secure; please safeguard your account credentials.</p>
+
+        <h2>6. Your Data Control &amp; Deletion Rights</h2>
+        <ul>
+          <li><strong>Access &amp; Modify:</strong> You can view, edit or delete local profile information in "My Profiles" in the app at any time.</li>
+          <li><strong>Clear Local Data:</strong> Use "Clear Data" or "Reset All" in Settings to permanently erase local profiles and records from the device sandbox.</li>
+          <li><strong>Cloud Account &amp; Data Deletion:</strong> To access, correct or delete your signed-in account and cloud data, email <strong>support@luopan.app</strong> from your registered email. We will process the request after verifying your identity. Signing out does not automatically delete your cloud account or data.</li>
+          <li><strong>Retention:</strong> To comply with order settlement, financial audit, refund reversal and anti-fraud obligations, certain transaction and wallet/referral ledger records may be retained as permitted by law. Deleted accounts cannot be restored.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The app is primarily intended for adults interested in traditional calendars, astronomy and Vedic culture. We do not knowingly collect personal information from children under 13 (or the equivalent age under local law). If you believe a minor provided information without guardian consent, contact us for deletion.</p>
+
+        <h2>8. Policy Changes</h2>
+        <p>We may update this Privacy Policy due to legal or product changes. Material updates will be posted on this page and in the app with an updated effective date. Continued use after an update constitutes acknowledgement and acceptance of the revised policy.</p>
+
+        <h2>9. Contact Us</h2>
+        <ul>
+          <li>Developer Team: <strong>LUOPAN Team</strong></li>
+          <li>Email: <strong>support@luopan.app</strong></li>
+        </ul>
+      </div>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      <span>·</span>
+      <a href="terms.html">服务条款 (Terms of Service)</a>
+      <span>·</span>
+      <a href="auto-renewal.html">自动续费说明 (Auto-Renewal)</a>
+    </div>
+    <div>&copy; 2026 LUOPAN. All rights reserved.</div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+
+    function toggleLanguage() {
+      const zhDiv = document.getElementById('content-zh');
+      const enDiv = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+
+      if (currentLang === 'zh') {
+        zhDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btn.textContent = '切换至中文';
+        currentLang = 'en';
+        document.documentElement.lang = 'en';
+        localStorage.setItem('vedic_privacy_lang', 'en');
+      } else {
+        zhDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btn.textContent = 'Switch to English';
+        currentLang = 'zh';
+        document.documentElement.lang = 'zh-CN';
+        localStorage.setItem('vedic_privacy_lang', 'zh');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('vedic_privacy_lang');
+      const browserLang = navigator.language || navigator.userLanguage;
+      if (savedLang === 'en' || (!savedLang && browserLang && !browserLang.startsWith('zh'))) {
+        toggleLanguage();
+      }
+    });
+  </script>
+
+</body>
+</html>
