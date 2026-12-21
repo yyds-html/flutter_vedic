@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>隐私保护政策 - 印占星盘（Vedic） | Privacy Policy</title>
   <meta name="description" content="印占星盘（Vedic Astrology / Jyotish）隐私保护政策，说明本地档案、云端账号、会员钱包、AI 解读与第三方服务的数据处理规则。">
   <style>
@@ -226,9 +226,38 @@
     .footer-links a { color: var(--text-sub); text-decoration: none; }
     .footer-links a:hover { color: var(--accent); }
 
-    @media (max-width: 600px) {
-      .article-card { padding: 24px 18px; border-radius: 14px; }
-      h1 { font-size: 1.6rem; }
+    @media (max-width: 640px) {
+      html { -webkit-text-size-adjust: 100%; }
+      body { overflow-wrap: anywhere; word-break: break-word; }
+      header { padding: 12px 16px; }
+      .header-content { padding: 12px 16px; }
+      .logo { gap: 8px; font-size: 1rem; }
+      .logo-badge { width: 22px; height: 22px; }
+      .lang-btn { padding: 6px 12px; font-size: 0.8rem; white-space: nowrap; }
+      main { margin: 16px auto 40px; padding: 0 12px; }
+      .article-card { padding: 20px 16px; border-radius: 14px; }
+      .meta { gap: 6px 10px; margin-bottom: 18px; font-size: 0.78rem; }
+      .meta-tag { padding: 2px 8px; }
+      h1 { font-size: 1.45rem; line-height: 1.35; }
+      .subtitle { font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; padding-bottom: 16px; }
+      h2 { font-size: 1.12rem; line-height: 1.4; margin: 26px 0 10px; }
+      h2::before { height: 16px; }
+      p { font-size: 0.94rem; line-height: 1.75; margin-bottom: 12px; }
+      ul, ol { margin: 10px 0 16px 20px; font-size: 0.94rem; line-height: 1.75; }
+      li { margin-bottom: 7px; }
+      .highlight-box { padding: 12px 14px; margin: 16px 0; border-radius: 0 10px 10px 0; }
+      .highlight-box p { font-size: 0.92rem; }
+      table { display: block; width: 100%; margin: 16px 0; font-size: 0.92rem; }
+      thead { display: none; }
+      tbody, tr, td { display: block; width: 100%; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; background-color: var(--card-bg); }
+      td { border: none; border-bottom: 1px solid var(--border); padding: 10px 12px; line-height: 1.65; }
+      tr td:last-child { border-bottom: none; }
+      td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+      code { white-space: normal; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+      footer { padding: 24px 16px; font-size: 0.8rem; }
+      .footer-links { flex-wrap: wrap; gap: 8px 14px; }
     }
   </style>
 </head>
@@ -275,34 +304,34 @@
           </thead>
           <tbody>
             <tr>
-              <td>档案与排盘数据</td>
-              <td>姓名或代号、性别、出生日期与时间、出生地及经纬度、档案备注、个人状态等。</td>
-              <td><strong>默认本地存储</strong>于设备沙盒数据库（tostore/SQLite）。当您主动使用 AI 解读、合盘或报告生成时，完成请求所需的姓名、盘面摘要、个人状态等上下文会通过 HTTPS 发送至服务端处理。</td>
+              <td data-label="信息类别">档案与排盘数据</td>
+              <td data-label="具体内容">姓名或代号、性别、出生日期与时间、出生地及经纬度、档案备注、个人状态等。</td>
+              <td data-label="处理方式与存储位置"><strong>默认本地存储</strong>于设备沙盒数据库（tostore/SQLite）。当您主动使用 AI 解读、合盘或报告生成时，完成请求所需的姓名、盘面摘要、个人状态等上下文会通过 HTTPS 发送至服务端处理。</td>
             </tr>
             <tr>
-              <td>账号与登录信息</td>
-              <td>邮箱地址、Google 账号标识及身份凭证、Supabase 用户 ID、登录方式。</td>
-              <td>仅在您主动注册或登录时，由 <strong>Supabase Auth</strong> 及 Google 登录服务处理，用于身份验证、权益恢复与账号安全。</td>
+              <td data-label="信息类别">账号与登录信息</td>
+              <td data-label="具体内容">邮箱地址、Google 账号标识及身份凭证、Supabase 用户 ID、登录方式。</td>
+              <td data-label="处理方式与存储位置">仅在您主动注册或登录时，由 <strong>Supabase Auth</strong> 及 Google 登录服务处理，用于身份验证、权益恢复与账号安全。</td>
             </tr>
             <tr>
-              <td>会员、金币与交易</td>
-              <td>会员类型与到期时间、金币余额、交易流水、订单或收据标识、RevenueCat 客户标识。</td>
-              <td>由 Google Play Billing / Apple StoreKit、<strong>RevenueCat</strong> 与 <strong>Supabase</strong> 处理，用于发放权益、充值到账、对账、退款与反作弊。</td>
+              <td data-label="信息类别">会员、金币与交易</td>
+              <td data-label="具体内容">会员类型与到期时间、金币余额、交易流水、订单或收据标识、RevenueCat 客户标识。</td>
+              <td data-label="处理方式与存储位置">由 Google Play Billing / Apple StoreKit、<strong>RevenueCat</strong> 与 <strong>Supabase</strong> 处理，用于发放权益、充值到账、对账、退款与反作弊。</td>
             </tr>
             <tr>
-              <td>报告解锁与 AI 请求</td>
-              <td>报告解锁记录与盘面事实指纹、提问内容、盘面摘要、个人状态、AI 生成内容与每日配额记录。</td>
-              <td>通过 <strong>Supabase Edge Functions（AI 网关）</strong> 发送至 <strong>Google Gemini API</strong> 等模型服务商生成文本，并用于配额限制、内容安全与故障排查。</td>
+              <td data-label="信息类别">报告解锁与 AI 请求</td>
+              <td data-label="具体内容">报告解锁记录与盘面事实指纹、提问内容、盘面摘要、个人状态、AI 生成内容与每日配额记录。</td>
+              <td data-label="处理方式与存储位置">通过 <strong>Supabase Edge Functions（AI 网关）</strong> 发送至 <strong>Google Gemini API</strong> 等模型服务商生成文本，并用于配额限制、内容安全与故障排查。</td>
             </tr>
             <tr>
-              <td>邀请与风控信息（如参与）</td>
-              <td>邀请码、绑定关系、返利与提现申请记录；填写邀请码时客户端生成的随机安装 ID 的不可逆 HMAC。</td>
-              <td>由 <strong>Supabase</strong> 处理，用于邀请奖励、活动风控与异常多账号识别。该 HMAC 不是硬件设备标识；我们不采集 IMEI、IDFA、MAC 地址或通讯录。</td>
+              <td data-label="信息类别">邀请与风控信息（如参与）</td>
+              <td data-label="具体内容">邀请码、绑定关系、返利与提现申请记录；填写邀请码时客户端生成的随机安装 ID 的不可逆 HMAC。</td>
+              <td data-label="处理方式与存储位置">由 <strong>Supabase</strong> 处理，用于邀请奖励、活动风控与异常多账号识别。该 HMAC 不是硬件设备标识；我们不采集 IMEI、IDFA、MAC 地址或通讯录。</td>
             </tr>
             <tr>
-              <td>服务日志与网络信息</td>
-              <td>请求时间、IP 地址、网络状态、错误日志、配额计数等。</td>
-              <td>用于安全风控、防滥用、每日额度限制与故障排查，按最小必要原则在服务端日志中保存。</td>
+              <td data-label="信息类别">服务日志与网络信息</td>
+              <td data-label="具体内容">请求时间、IP 地址、网络状态、错误日志、配额计数等。</td>
+              <td data-label="处理方式与存储位置">用于安全风控、防滥用、每日额度限制与故障排查，按最小必要原则在服务端日志中保存。</td>
             </tr>
           </tbody>
         </table>
@@ -376,34 +405,34 @@
           </thead>
           <tbody>
             <tr>
-              <td>Profile &amp; Chart Data</td>
-              <td>Name or alias, gender, birth date and time, birthplace and coordinates, profile notes and personal status.</td>
-              <td><strong>Stored locally by default</strong> in the device sandbox database (tostore/SQLite). When you voluntarily use AI interpretation, compatibility or report generation, necessary context such as name, chart summary and personal status is sent over HTTPS to our server for processing.</td>
+              <td data-label="Category">Profile &amp; Chart Data</td>
+              <td data-label="Details">Name or alias, gender, birth date and time, birthplace and coordinates, profile notes and personal status.</td>
+              <td data-label="Processing &amp; Storage"><strong>Stored locally by default</strong> in the device sandbox database (tostore/SQLite). When you voluntarily use AI interpretation, compatibility or report generation, necessary context such as name, chart summary and personal status is sent over HTTPS to our server for processing.</td>
             </tr>
             <tr>
-              <td>Account &amp; Login Information</td>
-              <td>Email address, Google account identifier and credentials, Supabase user ID and sign-in method.</td>
-              <td>Processed by <strong>Supabase Auth</strong> and Google Sign-In only when you register or sign in, for authentication, entitlement recovery and account security.</td>
+              <td data-label="Category">Account &amp; Login Information</td>
+              <td data-label="Details">Email address, Google account identifier and credentials, Supabase user ID and sign-in method.</td>
+              <td data-label="Processing &amp; Storage">Processed by <strong>Supabase Auth</strong> and Google Sign-In only when you register or sign in, for authentication, entitlement recovery and account security.</td>
             </tr>
             <tr>
-              <td>VIP, Coins &amp; Transactions</td>
-              <td>Membership type and expiry, coin balance, transaction history, order or receipt identifiers, RevenueCat customer ID.</td>
-              <td>Processed by Google Play Billing / Apple StoreKit, <strong>RevenueCat</strong> and <strong>Supabase</strong> to grant entitlements, credit coins, reconcile orders, handle refunds and prevent abuse.</td>
+              <td data-label="Category">VIP, Coins &amp; Transactions</td>
+              <td data-label="Details">Membership type and expiry, coin balance, transaction history, order or receipt identifiers, RevenueCat customer ID.</td>
+              <td data-label="Processing &amp; Storage">Processed by Google Play Billing / Apple StoreKit, <strong>RevenueCat</strong> and <strong>Supabase</strong> to grant entitlements, credit coins, reconcile orders, handle refunds and prevent abuse.</td>
             </tr>
             <tr>
-              <td>Report Unlocks &amp; AI Requests</td>
-              <td>Report unlock records and chart-fact fingerprints, questions, chart summaries, personal status, AI-generated text and daily quota records.</td>
-              <td>Sent through <strong>Supabase Edge Functions (AI gateway)</strong> to model providers such as <strong>Google Gemini API</strong> to generate text, and used for quota limits, content safety and troubleshooting.</td>
+              <td data-label="Category">Report Unlocks &amp; AI Requests</td>
+              <td data-label="Details">Report unlock records and chart-fact fingerprints, questions, chart summaries, personal status, AI-generated text and daily quota records.</td>
+              <td data-label="Processing &amp; Storage">Sent through <strong>Supabase Edge Functions (AI gateway)</strong> to model providers such as <strong>Google Gemini API</strong> to generate text, and used for quota limits, content safety and troubleshooting.</td>
             </tr>
             <tr>
-              <td>Referral &amp; Risk Control (if used)</td>
-              <td>Invite code, binding relationship, referral and withdrawal records; an irreversible HMAC of a random install ID generated on the client when an invite code is entered.</td>
-              <td>Processed by <strong>Supabase</strong> for referral rewards, campaign risk control and detecting abnormal multiple accounts. The HMAC is not a hardware identifier; we do not collect IMEI, IDFA, MAC addresses or contacts.</td>
+              <td data-label="Category">Referral &amp; Risk Control (if used)</td>
+              <td data-label="Details">Invite code, binding relationship, referral and withdrawal records; an irreversible HMAC of a random install ID generated on the client when an invite code is entered.</td>
+              <td data-label="Processing &amp; Storage">Processed by <strong>Supabase</strong> for referral rewards, campaign risk control and detecting abnormal multiple accounts. The HMAC is not a hardware identifier; we do not collect IMEI, IDFA, MAC addresses or contacts.</td>
             </tr>
             <tr>
-              <td>Service Logs &amp; Network Data</td>
-              <td>Request time, IP address, network status, error logs and quota counters.</td>
-              <td>Used for security, abuse prevention, daily quota enforcement and troubleshooting, retained in server logs only as necessary.</td>
+              <td data-label="Category">Service Logs &amp; Network Data</td>
+              <td data-label="Details">Request time, IP address, network status, error logs and quota counters.</td>
+              <td data-label="Processing &amp; Storage">Used for security, abuse prevention, daily quota enforcement and troubleshooting, retained in server logs only as necessary.</td>
             </tr>
           </tbody>
         </table>

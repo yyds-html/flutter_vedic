@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>用户服务协议与免责声明 - 印占星盘（Vedic） | Terms of Service</title>
   <meta name="description" content="印占星盘（Vedic Astrology / Jyotish）用户服务协议、免责声明、会员订阅与 AI 解读使用规则。">
   <style>
@@ -226,9 +226,38 @@
     .footer-links a { color: var(--text-sub); text-decoration: none; }
     .footer-links a:hover { color: var(--accent); }
 
-    @media (max-width: 600px) {
-      .article-card { padding: 24px 18px; border-radius: 14px; }
-      h1 { font-size: 1.6rem; }
+    @media (max-width: 640px) {
+      html { -webkit-text-size-adjust: 100%; }
+      body { overflow-wrap: anywhere; word-break: break-word; }
+      header { padding: 12px 16px; }
+      .header-content { padding: 12px 16px; }
+      .logo { gap: 8px; font-size: 1rem; }
+      .logo-badge { width: 22px; height: 22px; }
+      .lang-btn { padding: 6px 12px; font-size: 0.8rem; white-space: nowrap; }
+      main { margin: 16px auto 40px; padding: 0 12px; }
+      .article-card { padding: 20px 16px; border-radius: 14px; }
+      .meta { gap: 6px 10px; margin-bottom: 18px; font-size: 0.78rem; }
+      .meta-tag { padding: 2px 8px; }
+      h1 { font-size: 1.45rem; line-height: 1.35; }
+      .subtitle { font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; padding-bottom: 16px; }
+      h2 { font-size: 1.12rem; line-height: 1.4; margin: 26px 0 10px; }
+      h2::before { height: 16px; }
+      p { font-size: 0.94rem; line-height: 1.75; margin-bottom: 12px; }
+      ul, ol { margin: 10px 0 16px 20px; font-size: 0.94rem; line-height: 1.75; }
+      li { margin-bottom: 7px; }
+      .highlight-box { padding: 12px 14px; margin: 16px 0; border-radius: 0 10px 10px 0; }
+      .highlight-box p { font-size: 0.92rem; }
+      table { display: block; width: 100%; margin: 16px 0; font-size: 0.92rem; }
+      thead { display: none; }
+      tbody, tr, td { display: block; width: 100%; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; background-color: var(--card-bg); }
+      td { border: none; border-bottom: 1px solid var(--border); padding: 10px 12px; line-height: 1.65; }
+      tr td:last-child { border-bottom: none; }
+      td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+      code { white-space: normal; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+      footer { padding: 24px 16px; font-size: 0.8rem; }
+      .footer-links { flex-wrap: wrap; gap: 8px 14px; }
     }
   </style>
 </head>
@@ -277,29 +306,29 @@
           </thead>
           <tbody>
             <tr>
-              <td>印占排盘与分盘</td>
-              <td>Lahiri 恒星黄道、现代天文星历、北印/南印盘式与 D1/D9/D10 等分盘算法。</td>
-              <td>传统文化研习、个人反思与娱乐参考。</td>
+              <td data-label="服务功能">印占排盘与分盘</td>
+              <td data-label="算法 / 数据依托">Lahiri 恒星黄道、现代天文星历、北印/南印盘式与 D1/D9/D10 等分盘算法。</td>
+              <td data-label="服务定位">传统文化研习、个人反思与娱乐参考。</td>
             </tr>
             <tr>
-              <td>五曜历、大运与行运</td>
-              <td>Panchanga 五曜历、Vimshottari 大运/小运与行运周期计算。</td>
-              <td>传统历法与经典周期模型的数字化展示。</td>
+              <td data-label="服务功能">五曜历、大运与行运</td>
+              <td data-label="算法 / 数据依托">Panchanga 五曜历、Vimshottari 大运/小运与行运周期计算。</td>
+              <td data-label="服务定位">传统历法与经典周期模型的数字化展示。</td>
             </tr>
             <tr>
-              <td>日签、档案与合盘</td>
-              <td>基于档案信息与当天天象生成日签，结合双方档案进行合盘与 Ashtakoota 等关系分析。</td>
-              <td>个人状态记录、关系文化研讨与娱乐参考。</td>
+              <td data-label="服务功能">日签、档案与合盘</td>
+              <td data-label="算法 / 数据依托">基于档案信息与当天天象生成日签，结合双方档案进行合盘与 Ashtakoota 等关系分析。</td>
+              <td data-label="服务定位">个人状态记录、关系文化研讨与娱乐参考。</td>
             </tr>
             <tr>
-              <td>AI 解读与深度报告</td>
-              <td>通过服务端 AI 网关调用大语言模型进行文本生成，受每日配额与内容安全策略约束。</td>
-              <td>提供启发式文化解读，不代表客观真理或宿命结论。</td>
+              <td data-label="服务功能">AI 解读与深度报告</td>
+              <td data-label="算法 / 数据依托">通过服务端 AI 网关调用大语言模型进行文本生成，受每日配额与内容安全策略约束。</td>
+              <td data-label="服务定位">提供启发式文化解读，不代表客观真理或宿命结论。</td>
             </tr>
             <tr>
-              <td>账号、会员与钱包</td>
-              <td>Google Play / Apple App Store 应用内购买、RevenueCat 与 Supabase 云端服务（具体以应用内提供为准）。</td>
-              <td>会员权益、金币充值、报告解锁与跨设备同步。</td>
+              <td data-label="服务功能">账号、会员与钱包</td>
+              <td data-label="算法 / 数据依托">Google Play / Apple App Store 应用内购买、RevenueCat 与 Supabase 云端服务（具体以应用内提供为准）。</td>
+              <td data-label="服务定位">会员权益、金币充值、报告解锁与跨设备同步。</td>
             </tr>
           </tbody>
         </table>
@@ -381,29 +410,29 @@
           </thead>
           <tbody>
             <tr>
-              <td>Vedic Charts &amp; Divisional Charts</td>
-              <td>Lahiri sidereal zodiac, astronomical ephemeris, North/South Indian chart styles and D1/D9/D10 divisional chart calculations.</td>
-              <td>Cultural study, self-reflection and entertainment.</td>
+              <td data-label="Feature">Vedic Charts &amp; Divisional Charts</td>
+              <td data-label="Underlying Engine">Lahiri sidereal zodiac, astronomical ephemeris, North/South Indian chart styles and D1/D9/D10 divisional chart calculations.</td>
+              <td data-label="Purpose">Cultural study, self-reflection and entertainment.</td>
             </tr>
             <tr>
-              <td>Panchanga, Dashas &amp; Transits</td>
-              <td>Panchanga calculations, Vimshottari Mahadasha/Antardasha and planetary transit cycles.</td>
-              <td>Digital presentation of classical calendar and cycle models.</td>
+              <td data-label="Feature">Panchanga, Dashas &amp; Transits</td>
+              <td data-label="Underlying Engine">Panchanga calculations, Vimshottari Mahadasha/Antardasha and planetary transit cycles.</td>
+              <td data-label="Purpose">Digital presentation of classical calendar and cycle models.</td>
             </tr>
             <tr>
-              <td>Daily Insights, Profiles &amp; Compatibility</td>
-              <td>Daily insights based on profiles and current sky positions; compatibility analysis including Ashtakoota and related methods.</td>
-              <td>Personal status journaling, relationship study and entertainment.</td>
+              <td data-label="Feature">Daily Insights, Profiles &amp; Compatibility</td>
+              <td data-label="Underlying Engine">Daily insights based on profiles and current sky positions; compatibility analysis including Ashtakoota and related methods.</td>
+              <td data-label="Purpose">Personal status journaling, relationship study and entertainment.</td>
             </tr>
             <tr>
-              <td>AI Interpretations &amp; Reports</td>
-              <td>Large language models invoked through our server-side AI gateway, subject to daily quotas and safety controls.</td>
-              <td>Heuristic cultural interpretation, not objective truth or fatalistic conclusions.</td>
+              <td data-label="Feature">AI Interpretations &amp; Reports</td>
+              <td data-label="Underlying Engine">Large language models invoked through our server-side AI gateway, subject to daily quotas and safety controls.</td>
+              <td data-label="Purpose">Heuristic cultural interpretation, not objective truth or fatalistic conclusions.</td>
             </tr>
             <tr>
-              <td>Account, VIP &amp; Wallet</td>
-              <td>Google Play / Apple App Store in-app purchases, RevenueCat and Supabase cloud services (as available in the app).</td>
-              <td>Membership benefits, coin top-ups, report unlocks and cross-device access.</td>
+              <td data-label="Feature">Account, VIP &amp; Wallet</td>
+              <td data-label="Underlying Engine">Google Play / Apple App Store in-app purchases, RevenueCat and Supabase cloud services (as available in the app).</td>
+              <td data-label="Purpose">Membership benefits, coin top-ups, report unlocks and cross-device access.</td>
             </tr>
           </tbody>
         </table>
