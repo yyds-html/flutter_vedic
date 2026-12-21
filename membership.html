@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>会员服务协议 - 印占星盘（Vedic） | Membership Service Agreement</title>
+  <meta name="description" content="印占星盘（Vedic）会员服务协议：会员开通、权益、期限、退款与使用规则说明。">
+  <style>
+    :root {
+      --bg: #F9F7F2;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2C2B;
+      --text-sub: #5C625E;
+      --text-hint: #8D948F;
+      --accent: #556B48;
+      --accent-soft: rgba(85, 107, 72, 0.08);
+      --gold: #B88E3E;
+      --border: rgba(0, 0, 0, 0.08);
+      --header-border: rgba(0, 0, 0, 0.06);
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141615;
+        --card-bg: #1E201F;
+        --text-main: #E5E7E6;
+        --text-sub: #A2A8A4;
+        --text-hint: #6E7571;
+        --accent: #8FA87F;
+        --accent-soft: rgba(143, 168, 127, 0.12);
+        --gold: #D4A857;
+        --border: rgba(255, 255, 255, 0.08);
+        --header-border: rgba(255, 255, 255, 0.06);
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--header-border);
+      padding: 16px 24px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      background: linear-gradient(135deg, var(--gold), var(--accent));
+      border-radius: 6px;
+    }
+
+    .lang-btn {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      background-color: var(--accent);
+      color: #FFF;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .meta-tag {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin: 36px 0 14px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-sub); }
+    ul, ol { margin: 12px 0 18px 24px; color: var(--text-sub); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text-main); }
+
+    .highlight-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--text-main); font-weight: 500; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--header-border);
+      padding: 32px 24px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-hint);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* 使用纯净阅读底色，保留原有左右间距与卡片圆角 */
+    html,
+    body {
+      background-color: var(--card-bg);
+    }
+
+    header {
+      background-color: var(--card-bg);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      border-bottom: none;
+      padding: 14px 24px 4px;
+    }
+
+    .header-inner,
+    .header-content {
+      max-width: 812px;
+      margin: 0 auto;
+      padding: 9px 16px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo,
+    .brand {
+      min-width: 0;
+    }
+
+    .logo > span:last-child,
+    .brand > span:last-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    main {
+      margin-top: 20px;
+    }
+
+    .article-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 40px;
+    }
+
+    @media (max-width: 640px) {
+      html { -webkit-text-size-adjust: 100%; }
+      body { overflow-wrap: anywhere; word-break: break-word; }
+      header { padding: 10px 12px 2px; }
+      .header-inner, .header-content { max-width: none; padding: 8px 12px; border-radius: 14px; gap: 8px; }
+      .logo { gap: 8px; font-size: 1rem; }
+      .brand { gap: 8px; font-size: 1rem; }
+      .logo-badge { width: 22px; height: 22px; }
+      .lang-btn { padding: 6px 11px; font-size: 0.78rem; white-space: nowrap; flex-shrink: 0; }
+      main { margin: 14px auto 40px; padding: 0 12px; }
+      .article-card { padding: 20px 16px; border-radius: 14px; }
+      .meta { gap: 6px 10px; margin-bottom: 18px; font-size: 0.78rem; }
+      .meta-tag { padding: 2px 8px; }
+      h1 { font-size: 1.45rem; line-height: 1.35; }
+      .subtitle { font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; padding-bottom: 16px; }
+      h2 { font-size: 1.12rem; line-height: 1.4; margin: 26px 0 10px; }
+      h2::before { height: 16px; }
+      p { font-size: 0.94rem; line-height: 1.75; margin-bottom: 12px; }
+      ul, ol { margin: 10px 0 16px 20px; font-size: 0.94rem; line-height: 1.75; }
+      li { margin-bottom: 7px; }
+      .highlight-box { padding: 12px 14px; margin: 16px 0; border-radius: 0 10px 10px 0; }
+      .highlight-box p { font-size: 0.92rem; }
+      table { display: block; width: 100%; margin: 16px 0; font-size: 0.92rem; }
+      thead { display: none; }
+      tbody, tr, td { display: block; width: 100%; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; background-color: var(--card-bg); }
+      td { border: none; border-bottom: 1px solid var(--border); padding: 10px 12px; line-height: 1.65; }
+      tr td:last-child { border-bottom: none; }
+      td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+      code { white-space: normal; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+      footer { padding: 24px 16px; font-size: 0.8rem; }
+      .footer-links { flex-wrap: wrap; gap: 8px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge"></span>
+        <span>印占星盘 · Vedic</span>
+      </a>
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">Switch to English</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="article-card">
+      <!-- 中文版内容 -->
+      <div id="content-zh">
+        <div class="meta">
+          <span class="meta-tag">会员服务条款</span>
+          <span>生效日期：2026 年 12 月 21 日</span>
+          <span>适用应用：印占星盘（Vedic / Jyotish）</span>
+        </div>
+
+        <h1>会员服务协议</h1>
+        <div class="subtitle">本协议是《用户服务协议》的组成部分，用于说明会员的开通、权益、期限、使用规范、退款与变更规则。您勾选同意或购买会员服务，即表示您已阅读并同意本协议。</div>
+
+        <div class="highlight-box">
+          <p><strong>重要提示：</strong>会员属于应用内增值服务，仅在有效期内按本协议及购买页面展示的权益范围提供。会员权益不构成任何医疗、法律、金融投资建议，也不对排盘、报告或 AI 解读结果作任何准确性、收益或结果承诺。</p>
+        </div>
+
+        <h2>一、协议主体与适用范围</h2>
+        <p>本协议由您与 <strong>LUOPAN Team</strong>（以下简称“我们”或“平台”）共同缔结，适用于您在本应用内开通、使用、续费或恢复会员权益的全部行为。本协议与《用户服务协议》《隐私保护政策》《自动续费规则与取消指引》及《金币充值协议》共同构成完整的服务规则；就会员专项事项，本协议与上述文件不一致的，以本协议及《自动续费规则与取消指引》为准。</p>
+
+        <h2>二、会员类型与开通方式</h2>
+        <ul>
+          <li><strong>付费会员与通行证：</strong>我们可能提供连续订阅会员及不同期限的会员通行证（如 1 日、1 个月、3 个月、12 个月或终身会员等），具体类型、价格、计费周期及是否自动续费以应用内购买页面与最终商店结算页展示为准。</li>
+          <li><strong>新人体验会员：</strong>新用户可能获得限时体验 VIP 资格，其期限、领取条件与适用功能以活动页面展示为准。体验会员不属于付费订阅，不自动续费，亦不适用付费会员的每月赠送金币。</li>
+          <li><strong>有效期起算：</strong>付费会员权益自应用商店确认支付并校验成功时起算，至对应期限届满时终止。如购买页面或活动规则另有说明，以页面展示为准。</li>
+          <li><strong>未成年人：</strong>未成年人应在监护人同意与指导下开通或使用会员服务；如因误操作产生订阅或扣款，请及时联系应用商店或我们的客服邮箱协助处理。</li>
+        </ul>
+
+        <h2>三、会员权益说明</h2>
+        <p>会员权益的具体项目、数量与适用条件以应用内“会员权益”页面实时展示为准，当前可能包括：</p>
+        <ul>
+          <li><strong>AI 咨询次数：</strong>普通用户每日 2 次，有效会员每日 100 次；顾问对话与问事解卦等功能共用该每日额度，额度按自然日重置，未使用次数不结转。</li>
+          <li><strong>运势日历 AI 解读：</strong>仅有效会员可使用，且不占用上述 AI 咨询次数；具体可用范围以应用内页面为准。</li>
+          <li><strong>会员赠送金币：</strong>付费会员可能享有每月赠送金币权益（当前为每月 60 枚，具体以应用内页面及发放规则为准）；赠送金币仅限有效付费会员领取，新人体验 VIP 不适用。金币的使用、有效期与退款规则受《金币充值协议》约束。</li>
+          <li><strong>报告解锁优惠：</strong>有效会员解锁普通报告、特典报告及合盘报告时按应用内展示的会员价结算（当前分别为 5 折、6 折与 6 折），具体价格以解锁页面展示为准。</li>
+          <li><strong>权益调整：</strong>我们可能因产品迭代、运营安排、成本变化或法律法规要求调整权益内容、额度或折扣，并通过应用内页面或线上协议页面公示；调整不影响您在调整前已购买且仍在有效期内的会员期限，但具体权益范围以调整后的规则为准。</li>
+        </ul>
+
+        <h2>四、购买、支付与自动续费</h2>
+        <ul>
+          <li><strong>官方支付渠道：</strong>会员费用由 Google Play Billing 或 Apple App Store 等官方应用商店结算系统收取，本应用不收集或留存您的银行卡号、支付密码等金融凭证。</li>
+          <li><strong>自动续费：</strong>如您购买连续订阅会员，应用商店将在当前计费周期结束前按所选周期与价格自动扣款续费，详见《自动续费规则与取消指引》。您可随时在 Google Play 或 Apple App Store 账户设置中取消自动续费。</li>
+          <li><strong>非续费会员：</strong>会员通行证到期后自动终止，不会自动续费；如需继续使用，您可另行购买。</li>
+          <li><strong>价格变化：</strong>订阅价格或商品内容调整时，应用商店将按其平台规则通知您并取得同意；如您不同意，可在生效前取消自动续费。</li>
+          <li><strong>恢复购买：</strong>在同一操作系统及同一应用商店账号下更换设备或重装应用后，您可通过应用内“恢复购买”重新校验已购权益；登录并绑定应用账号的，权益可按应用内规则同步恢复。</li>
+        </ul>
+
+        <h2>五、会员期限、到期与账号绑定</h2>
+        <ul>
+          <li><strong>期限届满：</strong>会员权益到期后自动恢复为普通用户权益，已使用的报告解锁、AI 解读及已消耗金币不受影响。</li>
+          <li><strong>账号绑定：</strong>登录账号后，会员权益可与该账号绑定并用于跨设备恢复；未登录状态下权益与当前应用商店账号及安装环境关联，卸载重装、清除应用数据或更换设备时可能需通过“恢复购买”重新校验。</li>
+          <li><strong>账号切换：</strong>不同应用账号之间的会员权益不可转移、赠与或合并；切换账号后，以当前账号实际校验结果为准。</li>
+          <li><strong>异常校验：</strong>如发现同一权益被多设备或多账号异常共享、利用系统漏洞获取权益或其他违反本协议的行为，我们有权在合理范围内限制或暂停相关权益并保留追究责任的权利。</li>
+        </ul>
+
+        <h2>六、退款与异常处理</h2>
+        <ul>
+          <li><strong>退款政策：</strong>会员购买、扣款与退款均受 Google Play 或 Apple App Store 官方规则约束，请直接向对应应用商店提交退款申请。</li>
+          <li><strong>取消不等于退款：</strong>取消自动续费仅停止下一周期扣款，不影响当前周期内已生效的会员权益，已支付费用原则上不予退还，但法律法规或应用商店规则另有规定的除外。</li>
+          <li><strong>退款冲正：</strong>如发生退款、拒付或交易撤销，我们可能相应收回或扣减对应会员权益及通过会员权益获得的赠送金币。</li>
+          <li><strong>异常处理：</strong>如遇支付成功但会员未生效、重复扣款或其他异常，请复制应用内展示的「账户 ID」，保留应用商店订单号（如 GPA.xxxx），发送邮件至 support@luopan.app，我们将在核实后为您恢复权益或协助处理。</li>
+        </ul>
+
+        <h2>七、使用规范与行为限制</h2>
+        <ul>
+          <li><strong>合法合规使用：</strong>您不得出售、出租、出借、转让或公开分享会员账号及权益，不得通过破解、外挂、自动化脚本、批量注册、虚假交易、恶意退款或其他不正当方式获取、绕过或滥用会员权益。</li>
+          <li><strong>内容合规：</strong>使用会员 AI 解读等功能时，不得输入涉及违法、暴力、色情、仇恨、侵权、诈骗或侵害他人合法权益的内容。</li>
+          <li><strong>违规处置：</strong>如您违反本协议或相关法律法规，我们有权视情节采取警告、限制功能、扣减违规所得权益、暂停或终止会员服务等措施，必要时保留追究法律责任的权利；因违规被终止服务的，未使用期限原则上不予退款，法律法规另有规定的除外。</li>
+        </ul>
+
+        <h2>八、AI 服务与免责声明</h2>
+        <ul>
+          <li><strong>生成式 AI 特性：</strong>会员可使用更多次数的生成式 AI 解读，但 AI 具有概率性与随机性，输出内容仅供传统文化参考与自我探索，不代表客观真理、权威宿命论断或专业意见。</li>
+          <li><strong>非专业建议：</strong>本应用不是医疗机构、心理咨询机构、律师事务所或投资顾问，会员权益中的任何排盘、报告或 AI 解读均不得替代执业医师、心理咨询师、律师或金融专业人士的意见。</li>
+          <li><strong>服务可用性：</strong>受网络、设备、第三方模型服务或系统维护影响，AI 解读等功能可能出现短时延迟、中断或额度校验延迟，我们将尽合理努力恢复服务；因不可抗力或第三方服务异常导致的短时不可用，不视为我们违约。</li>
+          <li><strong>反馈渠道：</strong>如 AI 生成内容存在错误、不适或不当之处，您可重新生成或通过 <strong>support@luopan.app</strong> 向我们反馈，我们将在合理范围内核查处理。</li>
+        </ul>
+
+        <h2>九、协议变更与终止</h2>
+        <p>我们可能根据法律法规变化、应用商店政策或产品功能迭代修订本协议，并通过应用内页面或线上协议页面公示。修订后的协议自公示生效之日起适用；如您在更新后继续使用会员服务，即视为接受更新后的协议内容；如您不同意，可停止使用相关服务或取消自动续费。</p>
+        <p>如因业务调整、不可抗力或法律法规要求需终止会员服务的，我们将提前通过应用内或线上页面公告，并按照法律法规及应用商店规则妥善处理已购买但尚未使用完毕的付费会员权益。</p>
+
+        <h2>十、法律适用与联系我们</h2>
+        <p>本协议的订立、生效、解释与争议解决适用中华人民共和国法律（不含冲突法规则）。因本协议引起的争议，各方应先友好协商；协商不成的，提交平台开发者住所地有管辖权的人民法院解决。</p>
+        <ul>
+          <li>运营团队：<strong>LUOPAN Team</strong></li>
+          <li>客服邮箱：<strong>support@luopan.app</strong></li>
+          <li>联系时请提供「账户 ID」及 Google Play / Apple 订单号（如 GPA.xxxx），以便我们尽快核对。</li>
+        </ul>
+      </div>
+
+      <!-- English Version -->
+      <div id="content-en" style="display: none;">
+        <div class="meta">
+          <span class="meta-tag">Membership Terms</span>
+          <span>Effective Date: December 21, 2026</span>
+          <span>Applicable App: Vedic Astrology (Vedic / Jyotish)</span>
+        </div>
+
+        <h1>Membership Service Agreement</h1>
+        <div class="subtitle">This agreement forms part of the User Agreement and explains how membership is activated, what benefits it includes, how long it lasts, how it may be used, and how refunds and changes are handled. By checking the consent box or purchasing a membership, you confirm that you have read and agree to this agreement.</div>
+
+        <div class="highlight-box">
+          <p><strong>Important:</strong> Membership is an in-app value-added service provided only during its valid term and within the benefits shown on the purchase screen and in this agreement. Membership benefits do not constitute medical, legal or financial investment advice, and we make no promise regarding the accuracy, returns or outcomes of any chart, report or AI interpretation.</p>
+        </div>
+
+        <h2>1. Parties and Scope</h2>
+        <p>This agreement is entered into between you and <strong>LUOPAN Team</strong> ("we", "us" or the "Platform") and applies to all activation, use, renewal and restoration of membership benefits in this app. Together with the User Agreement, Privacy Policy, VIP Auto-Renewal Subscription Terms and Coin Recharge Agreement, it forms the complete set of service rules. For matters specific to membership, if this agreement conflicts with the documents above, this agreement and the VIP Auto-Renewal Subscription Terms prevail.</p>
+
+        <h2>2. Membership Types and Activation</h2>
+        <ul>
+          <li><strong>Paid Memberships and Passes:</strong> We may offer recurring VIP subscriptions and membership passes of various durations (such as 1-day, 1-month, 3-month, 12-month or lifetime plans). The available types, prices, billing periods and whether a plan auto-renews are subject to the in-app purchase screen and the final app-store checkout page.</li>
+          <li><strong>New-User Trial Membership:</strong> New users may receive a time-limited VIP trial. Its duration, eligibility and available features are subject to the campaign page. A trial membership is not a paid subscription, does not auto-renew and does not include the monthly coins granted to paid members.</li>
+          <li><strong>Start of Term:</strong> Paid membership begins when the official app store confirms and verifies payment and ends when the corresponding term expires, unless the purchase screen or campaign rules state otherwise.</li>
+          <li><strong>Minors:</strong> Minors should activate or use membership only with the consent and guidance of a guardian. If an accidental subscription or charge occurs, please contact the relevant app store or our support email promptly.</li>
+        </ul>
+
+        <h2>3. Membership Benefits</h2>
+        <p>The specific benefits, quotas and conditions are subject to the live "Membership Benefits" page in the app and may currently include:</p>
+        <ul>
+          <li><strong>AI Consultation Quota:</strong> Standard users receive 2 uses per day, while active members receive 100 uses per day. Advisor chat, divination Q&amp;A and related features share this daily quota. The quota resets each calendar day, and unused uses do not roll over.</li>
+          <li><strong>Daily Calendar AI Interpretation:</strong> Available only to active members and does not consume the AI consultation quota above. The exact scope is subject to the in-app page.</li>
+          <li><strong>Monthly Member Coins:</strong> Paid members may receive monthly coins (currently 60 coins per month, subject to the in-app page and granting rules). Monthly coins are available only to active paid members and do not apply to new-user VIP trials. The use, validity and refund of coins are governed by the Coin Recharge Agreement.</li>
+          <li><strong>Report Unlock Discounts:</strong> Active members unlock standard reports, premium reports and synastry reports at the member prices shown in the app (currently 50%, 60% and 60% of the original price respectively). The final price is subject to the unlock screen.</li>
+          <li><strong>Benefit Adjustments:</strong> We may adjust benefit content, quotas or discounts due to product updates, operational arrangements, cost changes or legal requirements, and will publish such adjustments in the app or on this page. Adjustments do not shorten the remaining term of a paid membership purchased before the adjustment, but the scope of benefits is subject to the updated rules.</li>
+        </ul>
+
+        <h2>4. Purchase, Payment and Auto-Renewal</h2>
+        <ul>
+          <li><strong>Official Payment Channels:</strong> Membership fees are collected through official app-store payment systems such as Google Play Billing or Apple App Store. The app does not collect or store your card number, payment password or other financial credentials.</li>
+          <li><strong>Auto-Renewal:</strong> If you purchase a recurring subscription, the app store will automatically charge the next billing period at the selected price before the current period ends, as described in the VIP Auto-Renewal Subscription Terms. You may cancel auto-renewal at any time in Google Play or Apple App Store account settings.</li>
+          <li><strong>Non-Renewing Passes:</strong> Membership passes end automatically upon expiry without auto-renewal. You may purchase again if you wish to continue.</li>
+          <li><strong>Price Changes:</strong> If subscription prices or product content change, the app store will notify you and obtain your consent in accordance with its platform rules. If you do not agree, you may cancel auto-renewal before the change takes effect.</li>
+          <li><strong>Restore Purchases:</strong> After changing devices or reinstalling the app on the same operating system and with the same app-store account, you can tap "Restore Purchases" in the app to re-verify your entitlements. If you are signed in and have bound an app account, benefits may also be restored in accordance with in-app rules.</li>
+        </ul>
+
+        <h2>5. Term, Expiry and Account Binding</h2>
+        <ul>
+          <li><strong>Expiry:</strong> When a membership expires, your account returns to standard-user benefits. Reports already unlocked, AI interpretations already generated and coins already consumed are not affected.</li>
+          <li><strong>Account Binding:</strong> After signing in, membership benefits may be bound to your app account for cross-device restoration. While signed out, benefits are associated with the current app-store account and installation environment; after uninstalling, clearing app data or changing devices, you may need to re-verify through "Restore Purchases".</li>
+          <li><strong>Account Switching:</strong> Membership benefits cannot be transferred, gifted or merged between app accounts. After switching accounts, the actual verification result for the current account applies.</li>
+          <li><strong>Verification Issues:</strong> If the same entitlement is abnormally shared across multiple devices or accounts, obtained through system vulnerabilities or otherwise used in breach of this agreement, we may within a reasonable scope restrict or suspend the relevant benefits and reserve the right to pursue liability.</li>
+        </ul>
+
+        <h2>6. Refunds and Issue Resolution</h2>
+        <ul>
+          <li><strong>Refund Policy:</strong> Membership purchases, charges and refunds are governed by Google Play or Apple App Store policies. Please submit refund requests directly to the relevant app store.</li>
+          <li><strong>Cancellation Is Not a Refund:</strong> Cancelling auto-renewal only stops the next billing cycle and does not affect benefits already active in the current period. Paid fees are generally non-refundable except as required by law or app-store rules.</li>
+          <li><strong>Reversal:</strong> If a refund, chargeback or transaction reversal occurs, we may reclaim or deduct the corresponding membership benefits and any monthly coins granted through the membership.</li>
+          <li><strong>Issue Resolution:</strong> If payment succeeded but membership did not activate, or if you were charged twice or encounter another issue, copy the "Account ID" shown in the app, keep your store order number (e.g., GPA.xxxx), and email support@luopan.app. We will verify and restore your benefits or assist accordingly.</li>
+        </ul>
+
+        <h2>7. Acceptable Use</h2>
+        <ul>
+          <li><strong>Lawful Use:</strong> You may not sell, rent, lend, transfer or publicly share membership accounts or benefits, or obtain, bypass or abuse membership benefits through cracking, plug-ins, automated scripts, bulk registration, fraudulent transactions, malicious refunds or other improper means.</li>
+          <li><strong>Content Compliance:</strong> When using member AI features, you may not input prompts involving illegal, violent, pornographic, hateful, infringing, fraudulent or otherwise unlawful content, or content that harms the rights of others.</li>
+          <li><strong>Enforcement:</strong> If you breach this agreement or applicable law, we may issue warnings, restrict features, deduct improperly obtained benefits, suspend or terminate membership, and reserve the right to pursue legal liability where necessary. If service is terminated for breach, unused periods are generally non-refundable except as required by law.</li>
+        </ul>
+
+        <h2>8. AI Services and Disclaimers</h2>
+        <ul>
+          <li><strong>Generative AI Characteristics:</strong> Membership provides higher AI usage quotas, but generative AI is probabilistic and random. Output is provided for traditional-culture reference and self-exploration only and does not represent objective truth, authoritative fate conclusions or professional advice.</li>
+          <li><strong>Not Professional Advice:</strong> This app is not a medical institution, psychological counseling service, law firm or investment advisor. No chart, report or AI interpretation available through membership may replace the advice of a licensed physician, psychological counselor, lawyer or financial professional.</li>
+          <li><strong>Service Availability:</strong> Due to network conditions, devices, third-party model services or system maintenance, AI features may experience brief delays, interruptions or quota-verification delays. We will make reasonable efforts to restore service. Brief unavailability caused by force majeure or third-party service failures is not a breach by us.</li>
+          <li><strong>Feedback:</strong> If AI-generated content is inaccurate, uncomfortable or otherwise inappropriate, you may regenerate it or contact us at <strong>support@luopan.app</strong>. We will review and handle it within a reasonable scope.</li>
+        </ul>
+
+        <h2>9. Changes and Termination</h2>
+        <p>We may revise this agreement due to changes in laws, app-store policies or product features, and will publish revisions in the app or on this page. Revised terms apply from the published effective date. If you continue using membership services after an update, you are deemed to accept the revised agreement. If you do not agree, you may stop using the relevant services or cancel auto-renewal.</p>
+        <p>If membership services must be terminated due to business adjustments, force majeure or legal requirements, we will announce it in advance in the app or on this page and properly handle paid membership benefits that have been purchased but not fully used in accordance with applicable law and app-store rules.</p>
+
+        <h2>10. Governing Law and Contact</h2>
+        <p>This agreement is governed by the laws of the People's Republic of China (excluding conflict-of-law rules). Any dispute arising from this agreement should first be resolved through friendly negotiation; if negotiation fails, it shall be submitted to the competent people's court where the platform developer is domiciled.</p>
+        <ul>
+          <li>Operator: <strong>LUOPAN Team</strong></li>
+          <li>Support Email: <strong>support@luopan.app</strong></li>
+          <li>Please include your "Account ID" and Google Play / Apple order number (e.g., GPA.xxxx) so we can verify promptly.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">隐私政策 (Privacy Policy)</a>
+      <span>·</span>
+      <a href="terms.html">服务条款 (Terms of Service)</a>
+      <span>·</span>
+      <a href="membership.html">会员服务协议 (Membership)</a>
+      <span>·</span>
+      <a href="auto-renewal.html">自动续费说明 (Auto-Renewal)</a>
+      <span>·</span>
+      <a href="coin-agreement.html">金币充值协议 (Coin Recharge)</a>
+    </div>
+    <div>&copy; 2026 LUOPAN. All rights reserved.</div>
+  </footer>
+
+  <script>
+    let currentLang = 'zh';
+
+    function toggleLanguage() {
+      const zhDiv = document.getElementById('content-zh');
+      const enDiv = document.getElementById('content-en');
+      const btn = document.getElementById('langToggle');
+
+      if (currentLang === 'zh') {
+        zhDiv.style.display = 'none';
+        enDiv.style.display = 'block';
+        btn.textContent = '切换至中文';
+        currentLang = 'en';
+        document.documentElement.lang = 'en';
+        localStorage.setItem('vedic_membership_lang', 'en');
+      } else {
+        zhDiv.style.display = 'block';
+        enDiv.style.display = 'none';
+        btn.textContent = 'Switch to English';
+        currentLang = 'zh';
+        document.documentElement.lang = 'zh-CN';
+        localStorage.setItem('vedic_membership_lang', 'zh');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('vedic_membership_lang');
+      const navLang = navigator.language || navigator.userLanguage;
+      if (savedLang === 'en' || (!savedLang && navLang && !navLang.startsWith('zh'))) {
+        toggleLanguage();
+      }
+    });
+  </script>
+</body>
+</html>
